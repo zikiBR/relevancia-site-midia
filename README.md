@@ -1,4 +1,5 @@
-# Mídia pública do site relevanciadigital.com.br
+# Passagem de arquivos para o site relevanciadigital.com.br
 
-Vídeos e capas do "Como funciona" do Relevância Licitações. Dados ilustrativos (fictícios).
-Usados pela página inicial do site; não contém código nem dados de clientes.
+Repositório usado só como caminho temporário para levar arquivos grandes até a Cloudflare.
+Os visitantes do site nunca acessam este repositório: tudo é servido pelo próprio domínio.
+Depois de cada publicação, os arquivos são retirados daqui.
