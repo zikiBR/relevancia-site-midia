@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demonstração da área do assinante | Relevância Licitações</title>
+<meta name="description" content="Veja como o assinante do Relevância Licitações consulta as oportunidades do dia. Demonstração com dados fictícios.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#13212C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313212C'/%3E%3Crect x='14' y='34' width='9' height='16' rx='2' fill='%23889199'/%3E%3Crect x='27.5' y='25' width='9' height='25' rx='2' fill='%23d9922e'/%3E%3Crect x='41' y='14' width='9' height='36' rx='2' fill='%233fa38d'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  .num{font-variant-numeric:tabular-nums}
+  :focus-visible{outline:2px solid #1F5D50;outline-offset:3px;border-radius:4px}
+  .score{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;width:72px}
+  .score i{height:6px;border-radius:1px;background:#DCE2DF}
+  .score i.on{background:#1F5D50}
+  .seg button[aria-pressed="true"]{background:#13212C;color:#fff}
+  .fb[aria-pressed="true"]{border-color:#1F5D50;background:#E4EEEA;color:#1F5D50;font-weight:600}
+  .fb.nao[aria-pressed="true"]{border-color:#B9C2BE;background:#EEF1F0;color:#55636F}
+  .card.descartado{opacity:.55}
+  .acomp[aria-pressed="true"]{background:#1F5D50;border-color:#1F5D50;color:#fff}
+  dialog::backdrop{background:rgba(19,33,44,.45)}
+</style>
+<style>@font-face{font-family:'Public Sans';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/public-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Public Sans';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/public-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Public Sans';font-style:italic;font-display:swap;font-weight:100 900;src:url(/fonts/public-sans-latin-wght-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Public Sans';font-style:italic;font-display:swap;font-weight:100 900;src:url(/fonts/public-sans-latin-ext-wght-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Public Sans,system-ui,Segoe UI,Roboto,Arial,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.bottom-6{bottom:1.5rem}.left-1\/2{left:50%}.mx-auto{margin-left:auto;margin-right:auto}.ml-1{margin-left:.25rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.w-\[min\(34rem\2c calc\(100\%-2rem\)\)\]{width:min(34rem,calc(100% - 2rem))}.w-full{width:100%}.max-w-5xl{max-width:64rem}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-linha>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(220 226 223/var(--tw-divide-opacity,1))}.rounded{border-radius:.25rem}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-t{border-top-width:1px}.border-\[\#C9D2CE\]{--tw-border-opacity:1;border-color:rgb(201 210 206/var(--tw-border-opacity,1))}.border-linha{--tw-border-opacity:1;border-color:rgb(220 226 223/var(--tw-border-opacity,1))}.border-pinho{--tw-border-opacity:1;border-color:rgb(31 93 80/var(--tw-border-opacity,1))}.bg-ambarclaro{--tw-bg-opacity:1;background-color:rgb(251 241 225/var(--tw-bg-opacity,1))}.bg-papel{--tw-bg-opacity:1;background-color:rgb(245 247 246/var(--tw-bg-opacity,1))}.bg-pinho{--tw-bg-opacity:1;background-color:rgb(31 93 80/var(--tw-bg-opacity,1))}.bg-pinhoclaro{--tw-bg-opacity:1;background-color:rgb(228 238 234/var(--tw-bg-opacity,1))}.bg-tinta{--tw-bg-opacity:1;background-color:rgb(19 33 44/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-0{padding:0}.p-0\.5{padding:.125rem}.p-5{padding:1.25rem}.p-8{padding:2rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.text-center{text-align:center}.font-sans{font-family:Public Sans,system-ui,Segoe UI,Roboto,Arial,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-snug{line-height:1.375}.tracking-\[-0\.02em\]{letter-spacing:-.02em}.tracking-tight{letter-spacing:-.025em}.text-ambar{--tw-text-opacity:1;color:rgb(168 107 18/var(--tw-text-opacity,1))}.text-ardosia{--tw-text-opacity:1;color:rgb(85 99 111/var(--tw-text-opacity,1))}.text-pinho{--tw-text-opacity:1;color:rgb(31 93 80/var(--tw-text-opacity,1))}.text-tinta{--tw-text-opacity:1;color:rgb(19 33 44/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.decoration-1{text-decoration-thickness:1px}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-\[\#1F5D50\]{accent-color:#1f5d50}.opacity-0{opacity:0}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:border-tinta:hover{--tw-border-opacity:1;border-color:rgb(19 33 44/var(--tw-border-opacity,1))}.hover\:bg-pinhoescuro:hover{--tw-bg-opacity:1;background-color:rgb(23 74 64/var(--tw-bg-opacity,1))}.hover\:text-tinta:hover{--tw-text-opacity:1;color:rgb(19 33 44/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}}</style>
+</head>
+<body class="bg-papel text-tinta font-sans antialiased">
+
+<div class="bg-tinta text-white text-sm">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+    <p>Demonstração com dados fictícios. É assim que o assinante vê a lista pelo link da mensagem das 7h.</p>
+    <a href="/#cadastro" class="font-semibold underline underline-offset-4">Quero participar do piloto</a>
+  </div>
+</div>
+
+<header class="border-b border-linha bg-white">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="/" class="flex items-center gap-2.5" aria-label="Relevância Licitações">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#13212C"/><rect x="14" y="34" width="9" height="16" rx="2" fill="#889199"/><rect x="27.5" y="25" width="9" height="25" rx="2" fill="#d9922e"/><rect x="41" y="14" width="9" height="36" rx="2" fill="#3fa38d"/></svg>
+      <span class="font-bold tracking-tight hidden sm:inline">Relevância Licitações</span>
+    </a>
+    <div class="flex items-center gap-4 text-sm">
+      <span class="text-ardosia hidden sm:inline">Aparelho conectado até <span class="num font-semibold text-tinta">25/12</span></span>
+      <button type="button" id="btn-equipe" class="rounded-lg border border-linha px-3 py-1.5 font-semibold hover:border-tinta">Equipe</button>
+      <button type="button" id="btn-cancelar" class="rounded-lg border border-linha px-3 py-1.5 font-semibold hover:border-tinta">Cancelar alertas</button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+  <h1 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.02em]">Bom dia, Empresa Exemplo</h1>
+  <p id="resumo" class="mt-2 text-lg text-ardosia"></p>
+
+  <!-- Abas da área (sem filtros nem ordenação, que a área real não tem) -->
+  <div class="mt-8 rounded-xl border border-linha bg-white">
+    <div class="flex flex-wrap items-center gap-3 px-4 py-3">
+      <div class="seg inline-flex rounded-lg border border-linha p-0.5 text-sm font-semibold" role="group" aria-label="Período">
+        <button type="button" data-periodo="hoje" aria-pressed="true" class="rounded-md px-3 py-1.5">Lista de <span class="num">24/11</span></button>
+        <button type="button" data-periodo="abertas" aria-pressed="false" class="rounded-md px-3 py-1.5 text-ardosia"><span class="sm:hidden">Abertas</span><span class="hidden sm:inline">Ainda abertas</span> <span id="n-abertas" class="num"></span></button>
+        <button type="button" data-periodo="minhas" aria-pressed="false" class="rounded-md px-3 py-1.5 text-ardosia">Vou participar <span id="n-minhas" class="num"></span></button>
+      </div>
+    </div>
+  </div>
+
+  <p id="contagem" class="mt-6 text-sm text-ardosia" aria-live="polite"></p>
+  <ol id="lista" class="mt-3 space-y-4"></ol>
+
+  <div id="vazio" hidden class="mt-3 rounded-xl border border-linha bg-white p-8 text-center">
+    <p class="font-bold" id="vazio-titulo"></p>
+    <p class="mt-1 text-ardosia" id="vazio-texto"></p>
+  </div>
+
+  <p class="mt-10 text-[13px] text-ardosia">O Score de Viabilidade PME é uma estimativa para priorizar a leitura, não uma garantia de vitória. As informações vêm do Portal Nacional de Contratações Públicas e não substituem a leitura do edital.</p>
+</main>
+
+<dialog id="dlg-equipe" aria-labelledby="equipe-titulo" class="w-[min(34rem,calc(100%-2rem))] rounded-xl border border-linha bg-white p-0 text-tinta">
+  <div class="flex items-start justify-between gap-4 border-b border-linha px-6 py-5">
+    <div><h2 id="equipe-titulo" class="text-xl font-bold">Equipe</h2><p class="mt-1 text-sm text-ardosia">Seu plano inclui o titular e mais 1 pessoa. Cada pessoa entra com o próprio WhatsApp e o próprio link.</p></div>
+    <button type="button" id="equipe-fechar" class="rounded-md px-2 py-1 text-2xl leading-none text-ardosia hover:text-tinta" aria-label="Fechar">×</button>
+  </div>
+  <ul id="equipe-lista" class="divide-y divide-linha px-6"></ul>
+  <form id="equipe-form" class="border-t border-linha px-6 py-5 space-y-4">
+    <p class="font-bold">Adicionar pessoa</p>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <label class="block text-sm"><span class="font-semibold">Nome</span><input name="nome" required maxlength="60" class="mt-1 w-full rounded-lg border border-[#C9D2CE] px-3 py-2" placeholder="Nome da pessoa"></label>
+      <label class="block text-sm"><span class="font-semibold">WhatsApp com DDD</span><input name="tel" required inputmode="tel" class="mt-1 w-full rounded-lg border border-[#C9D2CE] px-3 py-2" placeholder="(71) 99999-9999"></label>
+    </div>
+    <fieldset class="text-sm"><legend class="font-semibold">Como essa pessoa usa</legend>
+      <label class="mt-2 flex items-center gap-2"><input type="radio" name="modo" value="alerta" checked class="accent-[#1F5D50]"> Recebe o alerta das 7h e acessa a área</label>
+      <label class="mt-1.5 flex items-center gap-2"><input type="radio" name="modo" value="acesso" class="accent-[#1F5D50]"> Só acessa a área, pedindo um link quando precisar</label>
+    </fieldset>
+    <p class="text-[13px] text-ardosia">Ela recebe um convite no WhatsApp e só começa a receber mensagens depois de autorizar.</p>
+    <p id="equipe-erro" class="hidden text-sm text-ambar" role="alert"></p>
+    <button type="submit" class="rounded-lg bg-pinho px-4 py-2.5 font-semibold text-white hover:bg-pinhoescuro">Enviar convite</button>
+  </form>
+  <p id="equipe-cheio" hidden class="border-t border-linha px-6 py-5 text-sm text-ardosia">A equipe está completa. Para incluir mais pessoas, fale com o suporte.</p>
+</dialog>
+
+<div id="aviso" role="status" class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 rounded-lg bg-tinta px-4 py-3 text-sm text-white opacity-0 transition-opacity"></div>
+
+<script>
+(function () {
+  var HOJE = new Date('2026-11-24T08:00:00'); // data da demonstração
+  var PERFIL = ['Limpeza e conservação predial', 'Portaria, recepção e zeladoria', 'Material de limpeza'];
+  var DADOS = [
+    { id: 1, seg: 0, objeto: 'Serviços contínuos de limpeza e conservação em 12 unidades escolares', orgao: 'Prefeitura Municipal de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 480000, prazo: '2026-12-02T09:00', esfera: 'Municipal', score: 9, hoje: true, exig: 'atestado de capacidade técnica; certidões fiscais e trabalhista' },
+    { id: 2, seg: 1, objeto: 'Postos de portaria e recepção para a sede administrativa', orgao: 'Secretaria Estadual de Exemplo', local: 'Salvador (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 210000, prazo: '2026-11-28T10:00', esfera: 'Estadual', score: 8, hoje: true, exig: 'nenhuma explícita na listagem' },
+    { id: 3, seg: 2, objeto: 'Aquisição de material de limpeza e higiene para 6 meses', orgao: 'Câmara Municipal de Exemplo', local: 'Exemplo (BA)', modal: 'Dispensa Eletrônica 000/2026', valor: 65000, prazo: '2026-11-25T14:00', esfera: 'Municipal', score: 7, hoje: true, exig: 'certidões fiscais' },
+    { id: 4, seg: 0, objeto: 'Limpeza hospitalar com fornecimento de insumos', orgao: 'Fundação Estadual de Saúde de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: null, prazo: '2026-12-05T09:30', esfera: 'Estadual', score: 6, hoje: true, exig: 'atestado em limpeza hospitalar; registro no conselho de classe' },
+    { id: 5, seg: 1, objeto: 'Zeladoria e controle de acesso em 4 unidades de saúde', orgao: 'Prefeitura Municipal de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 156000, prazo: '2026-12-08T10:00', esfera: 'Municipal', score: 7, hoje: true, exig: 'certidões fiscais e trabalhista' },
+    { id: 6, seg: 2, objeto: 'Registro de preços de papel higiênico, sabonete e desinfetante', orgao: 'Universidade Federal de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 98000, prazo: '2026-12-03T09:00', esfera: 'Federal', score: 5, hoje: true, exig: 'amostras dos produtos; certidões fiscais' },
+    { id: 7, seg: 0, objeto: 'Limpeza e conservação do terminal rodoviário', orgao: 'Prefeitura Municipal de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 312000, prazo: '2026-11-27T09:00', esfera: 'Municipal', score: 8, hoje: false, exig: 'atestado de capacidade técnica' },
+    { id: 8, seg: 1, objeto: 'Recepção e telefonia para o fórum da comarca', orgao: 'Tribunal de Justiça de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 188000, prazo: '2026-12-01T10:00', esfera: 'Estadual', score: 6, hoje: false, exig: 'certidões fiscais e trabalhista; balanço patrimonial' },
+    { id: 9, seg: 2, objeto: 'Material de limpeza para as escolas da rede municipal', orgao: 'Prefeitura Municipal de Exemplo', local: 'Exemplo (BA)', modal: 'Pregão Eletrônico 000/2026', valor: 74000, prazo: '2026-11-26T14:00', esfera: 'Municipal', score: 8, hoje: false, exig: 'certidões fiscais' },
+    { id: 10, seg: 0, objeto: 'Limpeza de vidros e fachadas da sede regional', orgao: 'Autarquia Federal de Exemplo', local: 'Salvador (BA)', modal: 'Dispensa Eletrônica 000/2026', valor: 42000, prazo: '2026-11-30T09:00', esfera: 'Federal', score: 5, hoje: true, exig: 'certificado de trabalho em altura (NR-35)' }
+  ];
+
+  var estado = { periodo: 'hoje', fb: {}, acomp: { 7: true } };
+
+  function dias(d) { return Math.ceil((new Date(d) - HOJE) / 864e5); }
+  function dataBR(d) { var x = new Date(d); return String(x.getDate()).padStart(2, '0') + '/' + String(x.getMonth() + 1).padStart(2, '0') + ', ' + String(x.getHours()).padStart(2, '0') + 'h' + (x.getMinutes() ? String(x.getMinutes()).padStart(2, '0') : ''); }
+  function valorBR(v) { return v == null ? 'Sigiloso' : 'R$ ' + v.toLocaleString('pt-BR'); }
+  function barra(n) { var h = ''; for (var i = 0; i < 10; i++) h += i < n ? '<i class="on"></i>' : '<i></i>'; return '<span class="score" aria-hidden="true">' + h + '</span>'; }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+
+  var lista = document.getElementById('lista');
+
+  function filtrar() {
+    return DADOS.filter(function (x) {
+      if (estado.periodo === 'hoje' && !x.hoje) return false;
+      if (estado.periodo === 'minhas' && !estado.acomp[x.id]) return false;
+      if (dias(x.prazo) < 0) return false;
+      return true;
+    }).sort(function (a, b) {
+      return b.score - a.score;
+    });
+  }
+
+  function render() {
+    var itens = filtrar();
+    var novas = DADOS.filter(function (x) { return x.hoje; }).length;
+    var abertas = DADOS.filter(function (x) { return dias(x.prazo) >= 0; }).length;
+    document.getElementById('resumo').textContent = novas + ' licitações novas hoje no seu perfil e ' + abertas + ' ainda abertas.';
+    document.getElementById('contagem').textContent = itens.length === 1 ? '1 licitação' : itens.length + ' licitações';
+    document.getElementById('vazio').hidden = itens.length > 0;
+    var nMinhas = Object.keys(estado.acomp).filter(function (k) { return estado.acomp[k]; }).length;
+    document.getElementById('n-minhas').textContent = '(' + nMinhas + ')';
+    document.getElementById('n-abertas').textContent = '(' + abertas + ')';
+    var minhas = estado.periodo === 'minhas';
+    document.getElementById('vazio-titulo').textContent = minhas ? 'Nenhuma licitação marcada' : (estado.periodo === 'abertas' ? 'Nenhuma licitação aberta' : 'Nenhuma licitação nesta lista');
+    document.getElementById('vazio-texto').textContent = minhas ? 'Toque em "Vou participar" num edital para guardar aqui as que você está preparando.' : (estado.periodo === 'abertas' ? 'As oportunidades das próximas listas aparecem aqui até o prazo acabar.' : 'Veja as que ainda estão abertas.');
+    lista.innerHTML = itens.map(function (x) {
+      var d = dias(x.prazo), urg = d <= 5;
+      var fb = estado.fb[x.id];
+      return '<li class="card rounded-xl border border-linha bg-white p-5 sm:p-6' + (fb === 'nao' ? ' descartado' : '') + '">' +
+        '<div class="flex flex-wrap items-start justify-between gap-3">' +
+          '<span class="rounded-md bg-pinhoclaro px-2.5 py-1 text-[13px] font-semibold text-pinho">' + esc(PERFIL[x.seg]) + '</span>' +
+          '<span class="flex items-center gap-2">' + barra(x.score) + '<span class="num text-sm font-bold">' + x.score + ' de 10</span></span>' +
+        '</div>' +
+        '<h2 class="mt-3 text-lg font-bold leading-snug">' + esc(x.objeto) + '</h2>' +
+        '<p class="mt-1 text-ardosia">' + esc(x.orgao) + ', ' + esc(x.local) + '</p>' +
+        '<p class="text-[13px] text-ardosia num">' + esc(x.modal) + ', CNPJ 00.000.000/0001-00, controle PNCP 00000000000000-1-' + String(x.id).padStart(6, '0') + '/2026</p>' +
+        '<dl class="mt-4 grid grid-cols-3 gap-4 border-y border-linha py-3">' +
+          '<div><dt class="text-[13px] text-ardosia">Valor estimado</dt><dd class="num font-bold">' + valorBR(x.valor) + '</dd></div>' +
+          '<div><dt class="text-[13px] text-ardosia">Propostas até</dt><dd class="num font-bold"><span class="' + (urg ? 'rounded bg-ambarclaro px-1.5 py-0.5 text-ambar' : '') + '">' + dataBR(x.prazo) + '</span>' + (urg ? '<span class="block text-[12px] font-semibold text-ambar">' + (d <= 1 ? 'termina amanhã' : 'faltam ' + d + ' dias') + '</span>' : '') + '</dd></div>' +
+          '<div><dt class="text-[13px] text-ardosia">Esfera</dt><dd class="font-bold">' + x.esfera + '</dd></div>' +
+        '</dl>' +
+        '<p class="mt-3 text-sm"><span class="font-semibold">Exigências citadas:</span> <span class="text-ardosia">' + esc(x.exig) + '.</span></p>' +
+        '<div class="mt-4 flex flex-wrap items-center justify-between gap-3">' +
+          '<span class="flex flex-wrap items-center gap-4"><a href="https://pncp.gov.br" target="_blank" rel="noopener" class="font-semibold text-pinho underline underline-offset-4 decoration-1">Abrir edital no PNCP</a>' +
+          '<button type="button" data-acomp="' + x.id + '" aria-pressed="' + (!!estado.acomp[x.id]) + '" class="acomp rounded-md border border-pinho px-3 py-1.5 text-[13px] font-semibold text-pinho">' + (estado.acomp[x.id] ? 'Vou participar ✓' : 'Vou participar') + '</button></span>' +
+          '<span class="flex gap-2 text-[13px]" role="group" aria-label="Avaliar esta oportunidade">' +
+            '<button type="button" data-fb="sim" data-id="' + x.id + '" aria-pressed="' + (fb === 'sim') + '" class="fb rounded-md border border-linha bg-white px-3 py-1.5 font-medium hover:border-tinta">Serviu</button>' +
+            '<button type="button" data-fb="nao" data-id="' + x.id + '" aria-pressed="' + (fb === 'nao') + '" class="fb nao rounded-md border border-linha bg-white px-3 py-1.5 font-medium hover:border-tinta">Não é do meu ramo</button>' +
+          '</span>' +
+        '</div></li>';
+    }).join('');
+  }
+
+  document.querySelectorAll('.seg button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      estado.periodo = b.dataset.periodo;
+      document.querySelectorAll('.seg button').forEach(function (o) { var on = o === b; o.setAttribute('aria-pressed', on); o.classList.toggle('text-ardosia', !on); });
+      render();
+    });
+  });
+
+  var aviso = document.getElementById('aviso'), tAviso;
+  function avisar(t) { aviso.textContent = t; aviso.style.opacity = 1; clearTimeout(tAviso); tAviso = setTimeout(function () { aviso.style.opacity = 0; }, 2600); }
+
+  lista.addEventListener('click', function (e) {
+    var a = e.target.closest('button[data-acomp]');
+    if (a) {
+      var ida = +a.dataset.acomp;
+      estado.acomp[ida] = !estado.acomp[ida];
+      render();
+      avisar(estado.acomp[ida] ? 'Guardada em "Vou participar".' : 'Removida de "Vou participar".');
+      return;
+    }
+    var b = e.target.closest('button[data-fb]'); if (!b) return;
+    var id = +b.dataset.id;
+    estado.fb[id] = estado.fb[id] === b.dataset.fb ? undefined : b.dataset.fb;
+    render();
+    if (estado.fb[id]) avisar(estado.fb[id] === 'sim' ? 'Avaliação salva: serviu.' : 'Avaliação salva: não é do seu ramo. Isso ajusta as próximas listas.');
+  });
+
+  document.getElementById('btn-cancelar').addEventListener('click', function () { avisar('Na demonstração nada é cancelado. No serviço real, os alertas param na hora.'); });
+
+  // Equipe (demonstração: nada é enviado)
+  var equipe = [{ nome: 'Ana Souza', tel: '(71) 9XXXX-XX10', papel: 'Titular', modo: 'alerta', status: 'Ativa' }];
+  var dlg = document.getElementById('dlg-equipe');
+  function renderEquipe() {
+    document.getElementById('equipe-lista').innerHTML = equipe.map(function (m, i) {
+      return '<li class="flex flex-wrap items-center justify-between gap-3 py-4"><div><p class="font-semibold">' + esc(m.nome) + ' <span class="ml-1 rounded bg-papel px-1.5 py-0.5 text-[12px] font-medium text-ardosia">' + m.papel + '</span></p>' +
+        '<p class="text-sm text-ardosia num">' + esc(m.tel) + ', ' + (m.modo === 'alerta' ? 'recebe o alerta das 7h' : 'só acessa a área') + '</p>' +
+        '<p class="text-[13px] ' + (m.status === 'Ativa' ? 'text-pinho' : 'text-ambar') + ' font-semibold">' + m.status + '</p></div>' +
+        (i > 0 ? '<button type="button" data-remover="' + i + '" class="rounded-md border border-linha px-3 py-1.5 text-sm font-semibold hover:border-tinta">Remover acesso</button>' : '') + '</li>';
+    }).join('');
+    var cheio = equipe.length >= 2;
+    document.getElementById('equipe-form').hidden = cheio;
+    document.getElementById('equipe-cheio').hidden = !cheio;
+  }
+  document.getElementById('btn-equipe').addEventListener('click', function () { renderEquipe(); dlg.showModal(); });
+  document.getElementById('equipe-fechar').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  document.getElementById('equipe-lista').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-remover]'); if (!b) return;
+    equipe.splice(+b.dataset.remover, 1); renderEquipe();
+    avisar('Acesso removido. O link dessa pessoa parou de funcionar.');
+  });
+  document.getElementById('equipe-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, err = document.getElementById('equipe-erro');
+    var dig = f.tel.value.replace(/\D/g, '');
+    if (f.nome.value.trim().length < 2) { err.textContent = 'Informe o nome da pessoa.'; err.classList.remove('hidden'); return; }
+    if (!/^\d{2}9\d{8}$/.test(dig)) { err.textContent = 'Informe um WhatsApp válido com DDD.'; err.classList.remove('hidden'); return; }
+    err.classList.add('hidden');
+    equipe.push({ nome: f.nome.value.trim(), tel: '(' + dig.slice(0, 2) + ') ' + dig.slice(2, 7) + '-' + dig.slice(7), papel: 'Equipe', modo: f.modo.value, status: 'Convite enviado, aguardando autorização' });
+    f.reset(); renderEquipe();
+    avisar('Convite enviado. Na demonstração nenhuma mensagem é enviada de verdade.');
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

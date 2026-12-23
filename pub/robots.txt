@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /demo/
+Disallow: /a/
+
+Sitemap: https://relevanciadigital.com.br/sitemap.xml
