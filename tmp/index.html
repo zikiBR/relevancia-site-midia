@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relevância Licitações | As licitações do seu ramo, todo dia útil às 7h</title>
+<meta name="description" content="Alertas diários de licitações da Bahia filtradas pelo ramo da sua empresa, com Score de Viabilidade PME e link oficial do PNCP. Piloto aberto.">
+<meta property="og:title" content="Relevância Licitações">
+<meta property="og:description" content="Alertas diários de licitações da Bahia filtradas pelo ramo da sua empresa, com Score de Viabilidade PME e link oficial do PNCP. Piloto aberto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://relevanciadigital.com.br/">
+<link rel="canonical" href="https://relevanciadigital.com.br/">
+<meta name="theme-color" content="#13212C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313212C'/%3E%3Crect x='14' y='34' width='9' height='16' rx='2' fill='%23889199'/%3E%3Crect x='27.5' y='25' width='9' height='25' rx='2' fill='%23d9922e'/%3E%3Crect x='41' y='14' width='9' height='36' rx='2' fill='%233fa38d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  body{font-feature-settings:"tnum" 0}
+  .num{font-variant-numeric:tabular-nums}
+  :focus-visible{outline:2px solid #1F5D50;outline-offset:3px;border-radius:4px}
+  .campo{width:100%;border-radius:8px;border:1px solid #C9D2CE;background:#fff;padding:.7rem .85rem;color:#13212C;font-size:1rem}
+  .campo:focus{outline:none;border-color:#1F5D50;box-shadow:0 0 0 3px rgba(31,93,80,.18)}
+  .campo::placeholder{color:#8A959E}
+  details summary::-webkit-details-marker{display:none}
+  .sub{position:relative}
+  .sub input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+  .sub input:checked + span{border-color:#1F5D50;background:#E4EEEA;color:#13212C;font-weight:600}
+  .sub input:disabled + span{opacity:.4;cursor:not-allowed}
+  .sub input:focus-visible + span{outline:2px solid #1F5D50;outline-offset:2px}
+  .aba{color:rgba(255,255,255,.72)}
+  .aba:hover{color:#fff}
+  .aba[aria-selected="true"]{background:#fff;color:#13212C}
+  /* identidade escura: mesmo fundo do wallpaper e do perfil do WhatsApp */
+  .escuro{background:radial-gradient(120% 90% at 78% 70%,#183040 0%,#13212C 45%,#0d1820 100%);position:relative}
+  .escuro::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 47px,rgba(220,226,223,.035) 47px 48px)}
+  .escuro > *{position:relative}
+  .escuro :focus-visible,.topo-escuro :focus-visible{outline-color:#5bbca5}
+  /* barras da marca, grandes */
+  .marca{display:flex;align-items:flex-end;gap:clamp(14px,2.2vw,28px)}
+  .marca i{display:block;width:clamp(44px,6vw,78px);border-radius:10px}
+  .marca i:nth-child(1){height:clamp(80px,11vw,150px);background:#5d666e}
+  .marca i:nth-child(2){height:clamp(124px,17vw,232px);background:#d9922e}
+  .marca i:nth-child(3){height:clamp(180px,25vw,336px);background:#3fa38d;position:relative}
+  .marca i:nth-child(3)::after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:#13212C;border:6px solid #3fa38d;right:-14px;top:-14px}
+  /* barra do score: 10 segmentos */
+  .score{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;width:84px}
+  .score i{height:6px;border-radius:1px;background:#DCE2DF}
+  .score i.on{background:#1F5D50}
+  /* entrada única da lista do dia */
+  @media (prefers-reduced-motion:no-preference){
+    .linha-reg{opacity:0;transform:translateY(6px);animation:entra .5s ease-out forwards}
+    .linha-reg:nth-child(1){animation-delay:.15s}.linha-reg:nth-child(2){animation-delay:.3s}
+    .linha-reg:nth-child(3){animation-delay:.45s}.linha-reg:nth-child(4){animation-delay:.6s}
+    .linha-reg:nth-child(5){animation-delay:.75s}
+    @keyframes entra{to{opacity:1;transform:none}}
+  }
+</style>
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Public Sans,system-ui,Segoe UI,Roboto,Arial,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-left-\[7px\]{left:-7px}.-left-\[8px\]{left:-8px}.left-0{left:0}.right-0{right:0}.top-0{top:0}.top-1{top:.25rem}.top-1\.5{top:.375rem}.z-20{z-index:20}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.ml-1\.5{margin-left:.375rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-16{margin-top:4rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:.25rem}.h-16{height:4rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.max-h-72{max-height:18rem}.max-h-80{max-height:20rem}.min-h-\[5\.5rem\]{min-height:5.5rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-\[340px\]{max-width:340px}.max-w-leitura{max-width:38rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.flex-none{flex:none}.cursor-pointer{cursor:pointer}.scroll-mt-24{scroll-margin-top:6rem}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-\[minmax\(0\2c 1fr\)_92px_96px_92px\]{grid-template-columns:minmax(0,1fr) 92px 96px 92px}.grid-cols-\[minmax\(0\2c 1fr\)_auto\]{grid-template-columns:minmax(0,1fr) auto}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-10{gap:2.5rem}.gap-12{gap:3rem}.gap-14{gap:3.5rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-10{-moz-column-gap:2.5rem;column-gap:2.5rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-x-6{-moz-column-gap:1.5rem;column-gap:1.5rem}.gap-y-1\.5{row-gap:.375rem}.gap-y-2{row-gap:.5rem}.gap-y-2\.5{row-gap:.625rem}.gap-y-3{row-gap:.75rem}.space-y-10>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-linha>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(220 226 223/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-\[20px\]{border-radius:20px}.rounded-\[28px\]{border-radius:28px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-tl-none{border-top-left-radius:0}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-\[\#E7C48A\]{--tw-border-opacity:1;border-color:rgb(231 196 138/var(--tw-border-opacity,1))}.border-ardosia{--tw-border-opacity:1;border-color:rgb(85 99 111/var(--tw-border-opacity,1))}.border-linha{--tw-border-opacity:1;border-color:rgb(220 226 223/var(--tw-border-opacity,1))}.border-pinho{--tw-border-opacity:1;border-color:rgb(31 93 80/var(--tw-border-opacity,1))}.border-pinho\/30{border-color:rgba(31,93,80,.3)}.border-tinta{--tw-border-opacity:1;border-color:rgb(19 33 44/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.bg-\[\#075E54\]{--tw-bg-opacity:1;background-color:rgb(7 94 84/var(--tw-bg-opacity,1))}.bg-\[\#EFEAE2\]{--tw-bg-opacity:1;background-color:rgb(239 234 226/var(--tw-bg-opacity,1))}.bg-ambarclaro{--tw-bg-opacity:1;background-color:rgb(251 241 225/var(--tw-bg-opacity,1))}.bg-noite\/95{background-color:rgba(13,24,32,.95)}.bg-papel{--tw-bg-opacity:1;background-color:rgb(245 247 246/var(--tw-bg-opacity,1))}.bg-papel\/60{background-color:rgba(245,247,246,.6)}.bg-pinho{--tw-bg-opacity:1;background-color:rgb(31 93 80/var(--tw-bg-opacity,1))}.bg-pinhoclaro{--tw-bg-opacity:1;background-color:rgb(228 238 234/var(--tw-bg-opacity,1))}.bg-tinta{--tw-bg-opacity:1;background-color:rgb(19 33 44/var(--tw-bg-opacity,1))}.bg-verde{--tw-bg-opacity:1;background-color:rgb(63 163 141/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.p-0\.5{padding:.125rem}.p-1{padding:.25rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-16{padding-bottom:4rem}.pl-8{padding-left:2rem}.pr-4{padding-right:1rem}.pt-14{padding-top:3.5rem}.text-center{text-align:center}.text-right{text-align:right}.font-sans{font-family:Public Sans,system-ui,Segoe UI,Roboto,Arial,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-\[15px\]{font-size:15px}.text-\[17px\]{font-size:17px}.text-\[2\.4rem\]{font-size:2.4rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-\[1\.08\]{line-height:1.08}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[-0\.025em\]{letter-spacing:-.025em}.tracking-\[-0\.02em\]{letter-spacing:-.02em}.tracking-tight{letter-spacing:-.025em}.text-\[\#027EB5\]{--tw-text-opacity:1;color:rgb(2 126 181/var(--tw-text-opacity,1))}.text-\[\#111B21\]{--tw-text-opacity:1;color:rgb(17 27 33/var(--tw-text-opacity,1))}.text-\[\#6B4409\]{--tw-text-opacity:1;color:rgb(107 68 9/var(--tw-text-opacity,1))}.text-\[\#8696A0\]{--tw-text-opacity:1;color:rgb(134 150 160/var(--tw-text-opacity,1))}.text-ambar{--tw-text-opacity:1;color:rgb(168 107 18/var(--tw-text-opacity,1))}.text-ardosia{--tw-text-opacity:1;color:rgb(85 99 111/var(--tw-text-opacity,1))}.text-nevoa{--tw-text-opacity:1;color:rgb(154 167 177/var(--tw-text-opacity,1))}.text-pinho{--tw-text-opacity:1;color:rgb(31 93 80/var(--tw-text-opacity,1))}.text-tinta{--tw-text-opacity:1;color:rgb(19 33 44/var(--tw-text-opacity,1))}.text-verdeclaro{--tw-text-opacity:1;color:rgb(91 188 165/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/50{color:hsla(0,0%,100%,.5)}.text-white\/60{color:hsla(0,0%,100%,.6)}.text-white\/70{color:hsla(0,0%,100%,.7)}.text-white\/80{color:hsla(0,0%,100%,.8)}.underline{text-decoration-line:underline}.decoration-1{text-decoration-thickness:1px}.underline-offset-2{text-underline-offset:2px}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-\[\#1F5D50\]{accent-color:#1f5d50}.opacity-80{opacity:.8}.shadow-\[0_16px_32px_-16px_rgba\(19\2c 33\2c 44\2c \.35\)\]{--tw-shadow:0 16px 32px -16px rgba(19,33,44,.35);--tw-shadow-colored:0 16px 32px -16px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_1px_0_\#DCE2DF\2c 0_24px_48px_-28px_rgba\(19\2c 33\2c 44\2c \.35\)\]{--tw-shadow:0 1px 0 #dce2df,0 24px 48px -28px rgba(19,33,44,.35);--tw-shadow-colored:0 1px 0 var(--tw-shadow-color),0 24px 48px -28px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_24px_48px_-28px_rgba\(19\2c 33\2c 44\2c \.3\)\]{--tw-shadow:0 24px 48px -28px rgba(19,33,44,.3);--tw-shadow-colored:0 24px 48px -28px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_24px_48px_-28px_rgba\(19\2c 33\2c 44\2c \.4\)\]{--tw-shadow:0 24px 48px -28px rgba(19,33,44,.4);--tw-shadow-colored:0 24px 48px -28px var(--tw-shadow-color)}.shadow-\[0_24px_48px_-28px_rgba\(19\2c 33\2c 44\2c \.4\)\],.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-pinhoclaro{--tw-ring-opacity:1;--tw-ring-color:rgb(228 238 234/var(--tw-ring-opacity,1))}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.hover\:border-pinho:hover{--tw-border-opacity:1;border-color:rgb(31 93 80/var(--tw-border-opacity,1))}.hover\:bg-papel:hover{--tw-bg-opacity:1;background-color:rgb(245 247 246/var(--tw-bg-opacity,1))}.hover\:bg-pinhoescuro:hover{--tw-bg-opacity:1;background-color:rgb(23 74 64/var(--tw-bg-opacity,1))}.hover\:bg-verdeclaro:hover{--tw-bg-opacity:1;background-color:rgb(91 188 165/var(--tw-bg-opacity,1))}.hover\:text-verdeclaro:hover{--tw-text-opacity:1;color:rgb(91 188 165/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:not-sr-only:focus{position:static;width:auto;height:auto;padding:0;margin:0;overflow:visible;clip:auto;white-space:normal}.focus\:fixed:focus{position:fixed}.focus\:left-2:focus{left:.5rem}.focus\:top-2:focus{top:.5rem}.focus\:z-50:focus{z-index:50}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.focus\:px-3:focus{padding-left:.75rem;padding-right:.75rem}.focus\:py-2:focus{padding-top:.5rem;padding-bottom:.5rem}.disabled\:opacity-60:disabled{opacity:.6}.group[open] .group-open\:rotate-45{--tw-rotate:45deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width:640px){.sm\:absolute{position:absolute}.sm\:-left-\[6rem\]{left:-6rem}.sm\:top-0\.5{top:.125rem}.sm\:mb-0{margin-bottom:0}.sm\:ml-\[5\.75rem\]{margin-left:5.75rem}.sm\:inline{display:inline}.sm\:grid{display:grid}.sm\:hidden{display:none}.sm\:w-\[4\.75rem\]{width:4.75rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-\[11rem_minmax\(0\2c 1fr\)\]{grid-template-columns:11rem minmax(0,1fr)}.sm\:grid-cols-\[minmax\(0\2c 1fr\)_92px_96px_92px\]{grid-template-columns:minmax(0,1fr) 92px 96px 92px}.sm\:justify-start{justify-content:flex-start}.sm\:gap-6{gap:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-24{padding-top:6rem;padding-bottom:6rem}.sm\:py-28{padding-top:7rem;padding-bottom:7rem}.sm\:pb-24{padding-bottom:6rem}.sm\:pt-20{padding-top:5rem}.sm\:text-right{text-align:right}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[2\.4rem\]{font-size:2.4rem}.sm\:text-\[2\.6rem\]{font-size:2.6rem}.sm\:font-medium{font-weight:500}}@media (min-width:768px){.md\:block{display:block}.md\:flex{display:flex}.md\:grid-cols-\[minmax\(0\2c 1\.2fr\)_minmax\(0\2c 1fr\)_minmax\(0\2c 1\.3fr\)\]{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.3fr)}.md\:grid-cols-\[minmax\(0\2c 1fr\)_auto\]{grid-template-columns:minmax(0,1fr) auto}.md\:pb-4{padding-bottom:1rem}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-24{top:6rem}.lg\:mt-6{margin-top:1.5rem}.lg\:min-h-\[36rem\]{min-height:36rem}.lg\:grid-cols-\[minmax\(0\2c \.75fr\)_minmax\(0\2c 1\.25fr\)\]{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}.lg\:grid-cols-\[minmax\(0\2c \.8fr\)_minmax\(0\2c 1\.2fr\)\]{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.lg\:grid-cols-\[minmax\(0\2c 1\.1fr\)_minmax\(0\2c \.9fr\)\]{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}.lg\:grid-cols-\[minmax\(0\2c 1fr\)_minmax\(0\2c 1\.12fr\)\]{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}.lg\:grid-cols-\[minmax\(0\2c 1fr\)_minmax\(0\2c 1fr\)\]{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lg\:gap-14{gap:3.5rem}.lg\:text-\[3\.35rem\]{font-size:3.35rem}}</style>
+</head>
+<body class="bg-papel text-tinta font-sans antialiased">
+
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Pular para o conteúdo</a>
+
+<header class="topo-escuro sticky top-0 z-40 bg-noite/95 backdrop-blur border-b border-white/10 text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="/" class="flex items-center gap-2.5" aria-label="Relevância Licitações, início">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".08"/><rect x="14" y="34" width="9" height="16" rx="2" fill="#889199"/><rect x="27.5" y="25" width="9" height="25" rx="2" fill="#d9922e"/><rect x="41" y="14" width="9" height="36" rx="2" fill="#3fa38d"/></svg>
+      <span class="font-bold tracking-tight text-[17px]">Relevância Licitações</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-[15px] text-white/70" aria-label="Principal">
+      <a href="#como" class="hover:text-white">Como funciona</a>
+      <a href="#edital" class="hover:text-white">O que você recebe</a>
+      <a href="#segmentos" class="hover:text-white">Segmentos</a>
+      <a href="#perguntas" class="hover:text-white">Perguntas</a>
+    </nav>
+    <div class="flex items-center gap-4">
+      <a href="#assinante" class="hidden sm:inline text-[15px] text-white/70 hover:text-white">Já sou assinante</a>
+      <a href="#cadastro" class="rounded-lg bg-verde hover:bg-verdeclaro px-4 py-2 text-[15px] font-semibold text-tinta whitespace-nowrap">Quero participar do piloto</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- Topo -->
+<section class="escuro text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-16 sm:pt-20 sm:pb-24 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] gap-12 lg:gap-14 items-center">
+    <div>
+      <h1 class="text-[2.4rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-[-0.025em]">
+        As licitações do seu ramo, todo dia útil às 7h no seu WhatsApp.
+      </h1>
+      <p class="mt-6 text-lg leading-relaxed text-nevoa max-w-leitura">
+        Lemos o PNCP três vezes por dia e separamos só o que bate com o que a sua empresa vende, começando pelas prefeituras. Às 7h, o WhatsApp avisa quantas oportunidades saíram no seu perfil e qual a maior nota do dia. A lista completa fica na sua área do assinante.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <a href="#cadastro" class="rounded-lg bg-verde hover:bg-verdeclaro px-6 py-3.5 font-semibold text-tinta">Quero participar do piloto</a>
+        <a href="/demo/" class="font-semibold text-verdeclaro hover:text-white underline underline-offset-4 decoration-1">Ver a demonstração</a>
+      </div>
+      <p class="mt-5 text-sm text-nevoa">Sem cartão de crédito. Cancele quando quiser.</p>
+    </div>
+
+    <!-- Prévia com abas: lista do dia, mensagem das 7h, área do assinante -->
+    <div class="min-w-0 text-tinta" id="previa">
+      <div role="tablist" aria-label="Prévia do produto" class="mb-3 inline-flex flex-wrap gap-1 rounded-lg border border-white/10 bg-white/5 p-1 text-sm font-semibold">
+        <button type="button" role="tab" id="aba-lista" aria-controls="painel-lista" aria-selected="true" class="aba rounded-md px-3 py-1.5">Lista do dia</button>
+        <button type="button" role="tab" id="aba-msg" aria-controls="painel-msg" aria-selected="false" tabindex="-1" class="aba rounded-md px-3 py-1.5">Mensagem das 7h</button>
+        <button type="button" role="tab" id="aba-area" aria-controls="painel-area" aria-selected="false" tabindex="-1" class="aba rounded-md px-3 py-1.5">Área do assinante</button>
+      </div>
+      <div class="lg:min-h-[36rem]">
+      <div id="painel-lista" role="tabpanel" aria-labelledby="aba-lista">
+    <figure class="rounded-xl border border-linha bg-white shadow-[0_1px_0_#DCE2DF,0_24px_48px_-28px_rgba(19,33,44,.35)]">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-linha px-5 py-4">
+        <div>
+          <p class="font-bold">Lista de hoje</p>
+          <p class="text-sm text-ardosia">Perfil: limpeza e facilities, Bahia</p>
+        </div>
+        <p class="text-sm text-ardosia num">7 novas, 5 de maior score</p>
+      </div>
+      <div class="hidden sm:grid grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-4 px-5 py-2.5 text-[13px] font-semibold text-ardosia border-b border-linha bg-papel/60">
+        <span>Oportunidade</span><span class="text-right">Valor</span><span>Propostas até</span><span>Score PME</span>
+      </div>
+      <ol class="divide-y divide-linha">
+        <li class="linha-reg grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-x-4 gap-y-1.5 px-5 py-3.5 items-center">
+          <div class="min-w-0"><p class="font-semibold leading-snug">Limpeza e conservação em 12 escolas</p><p class="text-sm text-ardosia truncate">Prefeitura Municipal de Exemplo, Pregão Eletrônico</p></div>
+          <p class="num text-right font-semibold sm:font-medium">R$ 480 mil</p>
+          <p class="num text-sm"><span class="sm:hidden text-ardosia">Até </span>02/12, 09h</p>
+          <div class="flex items-center gap-2 justify-end sm:justify-start"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="num text-sm font-semibold" aria-label="Score 9 de 10">9</span></div>
+        </li>
+        <li class="linha-reg grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-x-4 gap-y-1.5 px-5 py-3.5 items-center">
+          <div class="min-w-0"><p class="font-semibold leading-snug">Postos de portaria e recepção</p><p class="text-sm text-ardosia truncate">Secretaria Estadual de Exemplo, Pregão Eletrônico</p></div>
+          <p class="num text-right font-semibold sm:font-medium">R$ 210 mil</p>
+          <p class="num text-sm"><span class="sm:hidden text-ardosia">Até </span><span class="rounded bg-ambarclaro px-1.5 py-0.5 text-ambar font-semibold">28/11, 10h</span></p>
+          <div class="flex items-center gap-2 justify-end sm:justify-start"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="num text-sm font-semibold" aria-label="Score 8 de 10">8</span></div>
+        </li>
+        <li class="linha-reg grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-x-4 gap-y-1.5 px-5 py-3.5 items-center">
+          <div class="min-w-0"><p class="font-semibold leading-snug">Material de limpeza e higiene</p><p class="text-sm text-ardosia truncate">Câmara Municipal de Exemplo, Dispensa Eletrônica</p></div>
+          <p class="num text-right font-semibold sm:font-medium">R$ 65 mil</p>
+          <p class="num text-sm"><span class="sm:hidden text-ardosia">Até </span><span class="rounded bg-ambarclaro px-1.5 py-0.5 text-ambar font-semibold">25/11, 14h</span></p>
+          <div class="flex items-center gap-2 justify-end sm:justify-start"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="num text-sm font-semibold" aria-label="Score 7 de 10">7</span></div>
+        </li>
+        <li class="linha-reg grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-x-4 gap-y-1.5 px-5 py-3.5 items-center">
+          <div class="min-w-0"><p class="font-semibold leading-snug">Limpeza hospitalar com insumos</p><p class="text-sm text-ardosia truncate">Fundação Estadual de Saúde de Exemplo, Pregão Eletrônico</p></div>
+          <p class="num text-right font-semibold sm:font-medium">Sigiloso</p>
+          <p class="num text-sm"><span class="sm:hidden text-ardosia">Até </span>05/12, 09h30</p>
+          <div class="flex items-center gap-2 justify-end sm:justify-start"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="num text-sm font-semibold" aria-label="Score 6 de 10">6</span></div>
+        </li>
+        <li class="linha-reg grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_92px_96px_92px] gap-x-4 gap-y-1.5 px-5 py-3.5 items-center">
+          <div class="min-w-0"><p class="font-semibold leading-snug">Jardinagem e roçagem de áreas verdes</p><p class="text-sm text-ardosia truncate">Prefeitura Municipal de Exemplo, Pregão Eletrônico</p></div>
+          <p class="num text-right font-semibold sm:font-medium">R$ 132 mil</p>
+          <p class="num text-sm"><span class="sm:hidden text-ardosia">Até </span>08/12, 10h</p>
+          <div class="flex items-center gap-2 justify-end sm:justify-start"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="num text-sm font-semibold" aria-label="Score 6 de 10">6</span></div>
+        </li>
+      </ol>
+      <figcaption class="flex flex-wrap justify-between gap-2 border-t border-linha px-5 py-3 text-[13px] text-ardosia">
+        <span>Fonte: Portal Nacional de Contratações Públicas</span>
+        <span>Exemplo com dados fictícios</span>
+      </figcaption>
+    </figure>
+      </div>
+      <div id="painel-msg" role="tabpanel" aria-labelledby="aba-msg" hidden>
+        <figure class="rounded-xl border border-white/10 bg-white/5 py-6 px-4">
+          <div class="mx-auto w-full max-w-[340px]">
+      <div class="rounded-[28px] border border-linha bg-white p-2.5 shadow-[0_24px_48px_-28px_rgba(19,33,44,.4)]">
+        <div class="overflow-hidden rounded-[20px] bg-[#EFEAE2]">
+          <div class="flex items-center gap-3 bg-[#075E54] px-4 py-3 text-white">
+            <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="32" fill="#13212C"/><rect x="16" y="34" width="8" height="14" rx="2" fill="#889199"/><rect x="28" y="26" width="8" height="22" rx="2" fill="#d9922e"/><rect x="40" y="16" width="8" height="32" rx="2" fill="#3fa38d"/></svg>
+            <div><p class="text-sm font-semibold">Relevância Licitações</p><p class="text-[11px] opacity-80">Conta comercial</p></div>
+          </div>
+          <div class="p-3 text-[13px] leading-relaxed text-[#111B21]">
+            <div class="rounded-lg rounded-tl-none bg-white p-3 shadow-sm">
+              <p>Olá, Empresa Exemplo. O relatório de licitações da sua assinatura de 02/12/2026 foi gerado: 7 oportunidades no seu perfil, com maior Score de Viabilidade 9/10. Para consultar, use o botão abaixo.</p>
+              <p class="mt-2 text-[11px] text-[#8696A0]">Só envia alertas. Para cancelar, use a área do assinante.</p>
+              <p class="text-right text-[11px] text-[#8696A0]">07:00</p>
+            </div>
+            <div class="mt-1 flex items-center justify-center gap-1.5 rounded-lg bg-white py-2.5 text-center font-semibold text-[#027EB5] shadow-sm"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2L7 9M12 9.5V13a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Abrir relatório</div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="mt-3 text-center text-[13px] text-nevoa">Mensagem das 7h, com dados fictícios</figcaption>
+          </div>
+        </figure>
+      </div>
+      <div id="painel-area" role="tabpanel" aria-labelledby="aba-area" hidden>
+        <figure class="rounded-xl border border-linha bg-white shadow-[0_1px_0_#DCE2DF,0_24px_48px_-28px_rgba(19,33,44,.35)]">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-linha px-5 py-4">
+            <div><p class="font-bold">Área do assinante</p><p class="text-sm text-ardosia">Empresa Exemplo, conectado neste aparelho</p></div>
+            <span class="text-sm font-semibold text-pinho">Cancelar alertas</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 border-b border-linha px-5 py-3 text-[13px]">
+            <span class="inline-flex rounded-md border border-linha p-0.5"><span class="rounded bg-tinta px-2 py-1 font-semibold text-white">Lista de 24/11</span><span class="px-2 py-1 text-ardosia">Ainda abertas</span><span class="px-2 py-1 text-ardosia">Vou participar</span></span>
+          </div>
+          <ul class="divide-y divide-linha">
+            <li class="px-5 py-4">
+              <div class="flex items-start justify-between gap-4"><p class="font-semibold leading-snug">Limpeza e conservação em 12 escolas</p><span class="flex items-center gap-2"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="num text-sm font-semibold">9</span></span></div>
+              <p class="text-sm text-ardosia">Prefeitura Municipal de Exemplo</p>
+              <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm"><span class="num font-semibold">R$ 480 mil</span><span class="num text-ardosia">Propostas até 02/12, 09h</span><span class="ml-auto flex gap-1.5 text-[12px]"><span class="rounded-md border border-pinho bg-pinhoclaro px-2 py-0.5 font-semibold text-pinho">Serviu</span><span class="rounded-md border border-linha px-2 py-0.5">Não é do meu ramo</span></span></div>
+            </li>
+            <li class="px-5 py-4">
+              <div class="flex items-start justify-between gap-4"><p class="font-semibold leading-snug">Material de limpeza e higiene</p><span class="flex items-center gap-2"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="num text-sm font-semibold">7</span></span></div>
+              <p class="text-sm text-ardosia">Câmara Municipal de Exemplo</p>
+              <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm"><span class="num font-semibold">R$ 65 mil</span><span class="num rounded bg-ambarclaro px-1.5 py-0.5 font-semibold text-ambar">Propostas até 25/11, 14h</span><span class="ml-auto flex gap-1.5 text-[12px]"><span class="rounded-md border border-linha px-2 py-0.5">Serviu</span><span class="rounded-md border border-linha px-2 py-0.5">Não é do meu ramo</span></span></div>
+            </li>
+          </ul>
+          <figcaption class="flex flex-wrap items-center justify-between gap-2 border-t border-linha px-5 py-3 text-[13px] text-ardosia">
+            <span>Exemplo com dados fictícios</span>
+            <a href="/demo/" class="font-semibold text-pinho underline underline-offset-4 decoration-1">Abrir a demonstração completa</a>
+          </figcaption>
+        </figure>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Faixa: fonte e abrangência (no lugar de logos de clientes) -->
+<section class="border-b border-linha bg-white" aria-label="Fonte dos dados">
+  <dl class="max-w-6xl mx-auto px-4 sm:px-6 py-6 grid sm:grid-cols-3 gap-6">
+    <div class="flex gap-3"><svg class="flex-none mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5D50" stroke-width="1.8" aria-hidden="true"><path d="M3 10h18M5 10V18M9 10v8M15 10v8M19 10v8M2 21h20M12 3l9 5H3l9-5z" stroke-linejoin="round"/></svg><div><dt class="text-sm text-ardosia">Fonte oficial</dt><dd class="font-semibold">Portal Nacional de Contratações Públicas</dd></div></div>
+    <div class="flex gap-3"><svg class="flex-none mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5D50" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><div><dt class="text-sm text-ardosia">Abrangência</dt><dd class="font-semibold">Órgãos municipais, estaduais e federais</dd></div></div>
+    <div class="flex gap-3"><svg class="flex-none mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5D50" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg><div><dt class="text-sm text-ardosia">Frequência</dt><dd class="font-semibold">Todo dia útil, às 7h</dd></div></div>
+  </dl>
+</section>
+
+<!-- Como funciona: linha do tempo -->
+<section id="como" class="py-20 sm:py-28 border-b border-linha">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,.9fr)] gap-14 items-start">
+    <div>
+      <h2 class="text-3xl sm:text-[2.4rem] font-extrabold tracking-[-0.02em] leading-tight">Antes do seu expediente, a lista já está pronta</h2>
+      <p class="mt-4 text-lg text-ardosia max-w-leitura">De segunda a sexta, sem você precisar abrir portal nenhum.</p>
+
+      <ol class="mt-12 relative border-l-2 border-linha ml-1.5 sm:ml-[5.75rem] space-y-10">
+        <li class="relative pl-8">
+          <span class="block mb-1 sm:mb-0 sm:absolute sm:-left-[6rem] sm:top-0.5 sm:w-[4.75rem] sm:text-right text-sm font-semibold text-ardosia leading-tight">6h, 13h<br class="hidden sm:inline"> e 20h</span>
+          <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-white border-2 border-ardosia" aria-hidden="true"></span>
+          <h3 class="font-bold text-lg">Coleta no PNCP</h3>
+          <p class="mt-1 text-ardosia max-w-leitura">Buscamos as contratações publicadas por órgãos municipais, estaduais e federais no PNCP.</p>
+        </li>
+        <li class="relative pl-8">
+          <span class="block mb-1 sm:mb-0 sm:absolute sm:-left-[6rem] sm:top-0.5 sm:w-[4.75rem] sm:text-right num font-extrabold text-pinho">7h</span>
+          <span class="absolute -left-[8px] top-1 h-3.5 w-3.5 rounded-full bg-pinho ring-4 ring-pinhoclaro" aria-hidden="true"></span>
+          <h3 class="font-bold text-lg">Aviso no WhatsApp, de segunda a sexta</h3>
+          <p class="mt-1 text-ardosia max-w-leitura">Quantas oportunidades saíram no seu perfil e a maior nota do dia, com um botão para a lista completa na sua área. Em dia sem novidade, chega um aviso curto.</p>
+        </li>
+        <li class="relative pl-8">
+          <span class="block mb-1 sm:mb-0 sm:absolute sm:-left-[6rem] sm:top-0.5 sm:w-[4.75rem] sm:text-right text-sm font-semibold text-ardosia leading-tight">O dia<br class="hidden sm:inline"> todo</span>
+          <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-white border-2 border-ardosia" aria-hidden="true"></span>
+          <h3 class="font-bold text-lg">Lista na sua área</h3>
+          <p class="mt-1 text-ardosia max-w-leitura">A lista do dia, as que ainda estão abertas, as que você marcou para participar e o link oficial de cada edital. Sem senha: o acesso vem pelo link da mensagem.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Execução do dia (padrão de trilha de status) -->
+    <figure class="rounded-xl border border-linha bg-white lg:mt-6 shadow-[0_24px_48px_-28px_rgba(19,33,44,.3)]">
+      <div class="flex items-baseline justify-between gap-3 border-b border-linha px-5 py-4">
+        <p class="font-bold">Execução de hoje</p>
+        <p class="text-sm text-ardosia num">Terça, 24/11</p>
+      </div>
+      <ol class="px-5 py-2">
+        <li class="flex gap-3 py-3 border-b border-linha"><svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E4EEEA"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#1F5D50" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="min-w-0 flex-1"><div class="flex justify-between gap-3"><p class="font-semibold">Coleta no PNCP</p><p class="num text-sm text-ardosia">06h00</p></div><p class="text-sm text-ardosia">Contratações novas lidas e salvas</p></div></li>
+        <li class="flex gap-3 py-3 border-b border-linha"><svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E4EEEA"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#1F5D50" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="min-w-0 flex-1"><div class="flex justify-between gap-3"><p class="font-semibold">Classificação e score</p><p class="num text-sm text-ardosia">06h20</p></div><p class="text-sm text-ardosia">Cada edital no segmento certo, com nota de 0 a 10</p></div></li>
+        <li class="flex gap-3 py-3 border-b border-linha"><svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E4EEEA"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#1F5D50" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="min-w-0 flex-1"><div class="flex justify-between gap-3"><p class="font-semibold">Lista do seu perfil</p><p class="num text-sm text-ardosia">06h40</p></div><p class="text-sm text-ardosia">7 novas em limpeza e facilities, Bahia</p></div></li>
+        <li class="flex gap-3 py-3 border-b border-linha"><svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#1F5D50"/><path d="M6 10.5l2.6 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="min-w-0 flex-1"><div class="flex justify-between gap-3"><p class="font-semibold">Mensagem no WhatsApp</p><p class="num text-sm font-semibold text-pinho">07h00</p></div><p class="text-sm text-ardosia">Entregue, com a contagem e a maior nota</p></div></li>
+        <li class="flex gap-3 py-3"><svg class="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="#55636F" stroke-width="2" stroke-dasharray="3 3"/></svg><div class="min-w-0 flex-1"><div class="flex justify-between gap-3"><p class="font-semibold">Área do assinante</p><p class="num text-sm text-ardosia">até 01/12</p></div><p class="text-sm text-ardosia">Disponível pelo link da mensagem</p></div></li>
+      </ol>
+      <figcaption class="border-t border-linha px-5 py-3 text-[13px] text-ardosia">Horários ilustrativos</figcaption>
+    </figure>
+  </div>
+  <!-- Vídeo da seção (legendas: tabela do documento da landing; dados ilustrativos) -->
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 mt-16">
+    <video id="video-como" class="w-full rounded-xl border border-linha bg-papel" muted loop playsinline preload="none"
+           poster="/video/como-funciona.jpg"
+           aria-label="Vídeo de 37 segundos com dados ilustrativos: cadastro com CNPJ, busca três vezes por dia no PNCP, nota de viabilidade de 0 a 10, aviso no WhatsApp às 7h de segunda a sexta e a lista na área do assinante.">
+    </video>
+  </div>
+  <script>
+    // Carrega e toca só quando a seção aparece; quem pede menos movimento vê a capa e pode dar o play.
+    (function () {
+      var v = document.getElementById('video-como');
+      if (!v) return;
+      // No celular, a versão vertical (mesmas legendas), que fica legível na tela estreita.
+      var vert = window.matchMedia && matchMedia('(max-width: 640px)').matches;
+      if (vert) v.poster = '/video/como-funciona-vertical.jpg';
+      v.src = vert ? '/video/como-funciona-vertical.mp4' : '/video/como-funciona.mp4';
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.controls = true; return; }
+      if (!('IntersectionObserver' in window)) { v.controls = true; return; }
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+          else if (!v.paused) v.pause();
+        });
+      }, { threshold: 0.35 }).observe(v);
+    })();
+  </script>
+</section>
+
+<!-- O que vem em cada edital -->
+<section id="edital" class="py-20 sm:py-28 border-b border-linha bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-[2.4rem] font-extrabold tracking-[-0.02em] leading-tight max-w-2xl">Cada edital chega pronto para você decidir se vale a pena</h2>
+    <div class="mt-12 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-12 items-start">
+      <article class="rounded-xl border border-linha bg-papel p-6 sm:p-7" aria-label="Exemplo de edital na área do assinante">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <span class="rounded-md bg-pinhoclaro px-2.5 py-1 text-[13px] font-semibold text-pinho">Limpeza e conservação predial</span>
+          <span class="flex items-center gap-2"><span class="score" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="num text-sm font-bold">9 de 10</span></span>
+        </div>
+        <h3 class="mt-4 text-xl font-bold leading-snug">Serviços contínuos de limpeza e conservação em 12 unidades escolares</h3>
+        <p class="mt-1.5 text-ardosia">Prefeitura Municipal de Exemplo, Exemplo (UF)</p>
+        <p class="text-sm text-ardosia num">Pregão Eletrônico 000/2026, CNPJ 00.000.000/0001-00, controle PNCP 00000000000000-1-000001/2026</p>
+        <dl class="mt-5 grid grid-cols-3 gap-4 border-y border-linha py-4">
+          <div><dt class="text-[13px] text-ardosia">Valor estimado</dt><dd class="num font-bold">R$ 480.000</dd></div>
+          <div><dt class="text-[13px] text-ardosia">Propostas até</dt><dd class="num font-bold">02/12, 09h</dd></div>
+          <div><dt class="text-[13px] text-ardosia">Esfera</dt><dd class="font-bold">Municipal</dd></div>
+        </dl>
+        <p class="mt-4 text-sm"><span class="font-semibold">Exigências citadas:</span> <span class="text-ardosia">atestado de capacidade técnica; certidões fiscais e trabalhista.</span></p>
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+          <span class="font-semibold text-pinho underline underline-offset-4 decoration-1">Abrir edital no PNCP</span>
+          <span class="flex gap-2 text-[13px]"><span class="rounded-md border border-linha bg-white px-2.5 py-1 font-medium">Serviu</span><span class="rounded-md border border-linha bg-white px-2.5 py-1 font-medium">Não é do meu ramo</span></span>
+        </div>
+        <p class="mt-5 text-[13px] text-ardosia">Exemplo com dados fictícios</p>
+      </article>
+
+      <dl class="divide-y divide-linha border-y border-linha">
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Objeto</dt><dd class="text-ardosia">O que o órgão quer contratar, em linguagem direta.</dd></div>
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Órgão e local</dt><dd class="text-ardosia">Nome, cidade, estado, CNPJ e código do órgão, e o número de controle no PNCP.</dd></div>
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Valor e prazo</dt><dd class="text-ardosia">Valor estimado (ou "sigiloso") e a data limite para enviar a proposta. Prazos curtos aparecem destacados.</dd></div>
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Exigências citadas</dt><dd class="text-ardosia">Atestados e certidões que aparecem no texto publicado. Nada é deduzido ou inventado.</dd></div>
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Score de Viabilidade PME</dt><dd class="text-ardosia">Nota de 0 a 10 que considera o encaixe com o seu segmento e a esfera do órgão, com prioridade para contratações municipais. Serve para priorizar a leitura e não garante vitória.</dd></div>
+        <div class="py-4 grid sm:grid-cols-[11rem_minmax(0,1fr)] gap-1 sm:gap-6"><dt class="font-bold">Link oficial</dt><dd class="text-ardosia">O edital completo no PNCP, para você ler antes de decidir.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- Segmentos -->
+<section id="segmentos" class="py-20 sm:py-28 border-b border-linha">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-12">
+    <div>
+      <h2 class="text-3xl sm:text-[2.4rem] font-extrabold tracking-[-0.02em] leading-tight">Feito para pequenas e médias empresas que vendem para o governo</h2>
+      <p class="mt-4 text-lg text-ardosia">O piloto começa por quatro áreas. Os outros segmentos da lista já podem ser escolhidos no cadastro.</p>
+      <a href="#cadastro" class="mt-6 inline-block font-semibold text-pinho underline underline-offset-4 decoration-1">Ver todos os segmentos no cadastro</a>
+    </div>
+    <dl class="grid sm:grid-cols-2 gap-x-10">
+      <div class="border-t-2 border-tinta py-5"><dt class="text-lg font-bold">Limpeza e facilities</dt><dd class="mt-1.5 text-ardosia">Limpeza e conservação predial; portaria, recepção e zeladoria; material de limpeza.</dd></div>
+      <div class="border-t-2 border-tinta py-5"><dt class="text-lg font-bold">Informática</dt><dd class="mt-1.5 text-ardosia">Equipamentos e suprimentos; manutenção; redes e cabeamento estruturado.</dd></div>
+      <div class="border-t-2 border-tinta py-5"><dt class="text-lg font-bold">Saúde</dt><dd class="mt-1.5 text-ardosia">Insumos e materiais hospitalares; medicamentos de uso humano; equipamentos médico-hospitalares.</dd></div>
+      <div class="border-t-2 border-tinta py-5"><dt class="text-lg font-bold">Construção</dt><dd class="mt-1.5 text-ardosia">Reforma e manutenção predial; obras de pequeno e médio porte; material de construção.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- Oferta -->
+<section class="escuro text-white overflow-hidden">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid md:grid-cols-[minmax(0,1fr)_auto] gap-12 items-end">
+    <div class="md:pb-4">
+      <h2 class="text-3xl sm:text-[2.6rem] font-extrabold tracking-[-0.02em] leading-tight">Participe do piloto na Bahia</h2>
+      <p class="mt-4 text-lg text-nevoa max-w-leitura">Estamos abrindo o serviço para um grupo pequeno de empresas. Durante o piloto você recebe os alertas sem custo e nos conta o que serviu e o que não serviu. Início previsto: 11 de janeiro de 2027. Nesta primeira fase atendemos empresas que disputam licitações na Bahia. Outros estados entram nas próximas fases.</p>
+      <a href="#cadastro" class="mt-8 inline-block rounded-lg bg-verde hover:bg-verdeclaro px-6 py-3.5 font-semibold text-tinta">Quero participar do piloto</a>
+    </div>
+    <div class="hidden md:block pr-4" aria-hidden="true">
+      <div class="marca"><i></i><i></i><i></i></div>
+      <div class="mt-4 h-1 rounded bg-white/20"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Cadastro -->
+<section id="cadastro" class="py-20 sm:py-28 border-b border-linha">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[minmax(0,.75fr)_minmax(0,1.25fr)] gap-12 items-start">
+    <div class="lg:sticky lg:top-24">
+      <h2 class="text-3xl sm:text-[2.4rem] font-extrabold tracking-[-0.02em] leading-tight">Gratuito durante o piloto. Sem cartão. Leva 1 minuto.</h2>
+      <p class="mt-4 text-lg text-ardosia">Leva cerca de um minuto.</p>
+      <h3 class="mt-10 font-bold">Depois do cadastro</h3>
+      <ol class="mt-4 space-y-4">
+        <li class="flex gap-4"><span class="flex h-7 w-7 flex-none items-center justify-center rounded-full border border-tinta text-sm font-bold num">1</span><p class="text-ardosia">Preencha o cadastro.</p></li>
+        <li class="flex gap-4"><span class="flex h-7 w-7 flex-none items-center justify-center rounded-full border border-tinta text-sm font-bold num">2</span><p class="text-ardosia">Conferimos os seus dados.</p></li>
+        <li class="flex gap-4"><span class="flex h-7 w-7 flex-none items-center justify-center rounded-full border border-tinta text-sm font-bold num">3</span><p class="text-ardosia">Avisamos pelo WhatsApp quando o seu acesso for liberado, com a data do primeiro alerta.</p></li>
+      </ol>
+    </div>
+
+    <div>
+      <form id="form-cadastro" class="rounded-xl border border-linha bg-white p-6 sm:p-8 space-y-6" novalidate>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <label class="block"><span class="text-sm font-semibold">Seu nome</span>
+            <input class="campo mt-1.5" name="nome" autocomplete="name" required maxlength="80" placeholder="Nome e sobrenome"></label>
+          <label class="block"><span class="text-sm font-semibold">Empresa</span>
+            <input class="campo mt-1.5" name="empresa" autocomplete="organization" required maxlength="120" placeholder="Nome da empresa"></label>
+          <label class="block"><span class="text-sm font-semibold">CNPJ da empresa</span>
+            <input class="campo mt-1.5 num" name="cnpj" required maxlength="18" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="00.000.000/0000-00">
+            <span class="mt-1 block text-[13px] text-ardosia">Usamos para conferir a situação da empresa na Receita Federal.</span></label>
+          <label class="block"><span class="text-sm font-semibold">WhatsApp com DDD</span>
+            <input class="campo mt-1.5" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(71) 99999-9999">
+            <span class="mt-1 block text-[13px] text-ardosia">É nesse número que chega o alerta das 7h.</span></label>
+          <label class="block"><span class="text-sm font-semibold">E-mail <span class="font-normal text-ardosia">(opcional)</span></span>
+            <input class="campo mt-1.5" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@empresa.com.br">
+            <span class="mt-1 block text-[13px] text-ardosia">Usamos só se o alerta do WhatsApp não for entregue. Nada de propaganda.</span></label>
+          <label class="block"><span class="text-sm font-semibold">Estado onde você quer disputar licitações</span>
+            <select class="campo mt-1.5" name="uf" required>
+              <option value="">Selecione</option>
+              <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option>
+            </select>
+            <span id="aviso-uf" class="hidden mt-1 block text-[13px] text-ambar" aria-live="polite">O piloto atende só licitações da Bahia. Você pode se cadastrar mesmo assim: o cadastro entra na lista de espera e avisamos quando o seu estado for liberado.</span></label>
+        </div>
+        <label class="block"><span class="text-sm font-semibold">Cidades ou região de preferência <span class="font-normal text-ardosia">(opcional)</span></span>
+          <input class="campo mt-1.5" name="regiao" maxlength="120" placeholder="Ex.: Salvador e região metropolitana"></label>
+
+        <fieldset>
+          <legend class="text-sm font-semibold">Seus segmentos <span id="contador" class="font-normal text-ardosia">(até 5, nenhum escolhido)</span></legend>
+          <div class="relative mt-2">
+            <input class="campo" id="busca-sub" type="search" autocomplete="off" placeholder="O que você vende? Ex.: marmita, ar-condicionado, câmeras, asfalto" aria-label="Buscar segmento pelo que você vende ou faz" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugestoes">
+            <ul id="sugestoes" role="listbox" aria-label="Segmentos sugeridos" class="hidden absolute z-20 left-0 right-0 mt-1 max-h-72 overflow-y-auto rounded-lg border border-linha bg-white py-1 shadow-[0_16px_32px_-16px_rgba(19,33,44,.35)]"></ul>
+          </div>
+          <p id="aviso-sub" class="sr-only" aria-live="polite"></p>
+          <div id="lista-sub" class="mt-3 max-h-80 overflow-y-auto rounded-lg border border-linha bg-papel p-4 space-y-5"></div>
+          <p id="ajuda-limite" class="hidden mt-2 text-[13px] text-ardosia" aria-live="polite">Você chegou ao limite de 5 segmentos. Para trocar um, desmarque outro. O que ficou de fora pode ir no campo "O que mais a sua empresa faz ou vende?".</p>
+        </fieldset>
+
+        <label class="block"><span class="text-sm font-semibold">O que mais a sua empresa faz ou vende? <span class="font-normal text-ardosia">(opcional)</span></span>
+          <textarea class="campo mt-1.5 min-h-[5.5rem]" name="outros_produtos" maxlength="300" placeholder="Ex.: locação de banheiros químicos, lavagem de caixas d'água, venda de extintores"></textarea>
+          <span class="mt-1 block text-[13px] text-ardosia">Não muda a sua lista. Usamos para melhorar a lista de segmentos.</span></label>
+
+        <div class="hidden" aria-hidden="true"><label>Não preencha <input name="site_url" tabindex="-1" autocomplete="off"></label></div>
+
+        <label class="flex items-start gap-3 rounded-lg border border-linha bg-papel p-4">
+          <input type="checkbox" name="optin" required class="mt-0.5 h-5 w-5 flex-none accent-[#1F5D50]">
+          <span class="text-sm text-ardosia">Aceito receber alertas diários de licitações da Relevância Licitações pelo WhatsApp, no número informado, e por e-mail quando o WhatsApp falhar. Posso cancelar quando quiser. Li a <a href="/privacidade/" class="font-semibold text-tinta underline underline-offset-2">política de privacidade</a>.</span>
+        </label>
+
+        <p id="erro" class="hidden rounded-lg border border-[#E7C48A] bg-ambarclaro px-4 py-3 text-sm text-[#6B4409]" role="alert"></p>
+
+        <button id="btn-enviar" type="submit" class="w-full rounded-lg bg-pinho hover:bg-pinhoescuro px-6 py-4 font-semibold text-white disabled:opacity-60">Quero participar do piloto</button>
+        <p class="text-center text-[13px] text-ardosia">Sem cartão de crédito. Sem compromisso.</p>
+      </form>
+
+      <div id="sucesso" class="hidden rounded-xl border border-pinho/30 bg-pinhoclaro p-8" role="status">
+        <h3 class="text-2xl font-extrabold">Cadastro recebido</h3>
+        <p class="mt-3 text-ardosia">Avisamos pelo WhatsApp quando o seu acesso for liberado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Já sou assinante + Perguntas -->
+<section id="perguntas" class="py-20 sm:py-28">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[minmax(0,.75fr)_minmax(0,1.25fr)] gap-12 items-start">
+    <div>
+      <h2 class="text-3xl sm:text-[2.4rem] font-extrabold tracking-[-0.02em] leading-tight">Perguntas frequentes</h2>
+      <div id="assinante" class="mt-8 rounded-xl border border-linha bg-white p-6 scroll-mt-24">
+        <h3 class="font-bold text-lg">Já sou assinante</h3>
+        <p class="mt-2 text-ardosia">Não existe senha. O acesso à sua área chega pelo botão "Abrir relatório" da mensagem das 7h. O link é pessoal e vale por 7 dias.</p>
+        <a href="https://wa.me/5571996143100?text=Ol%C3%A1!%20Sou%20assinante%20do%20Relev%C3%A2ncia%20Licita%C3%A7%C3%B5es%20e%20preciso%20de%20ajuda%20com%20o%20acesso." target="_blank" rel="noopener" class="mt-4 inline-block font-semibold text-pinho underline underline-offset-4 decoration-1">Perdi o link: falar com o suporte</a>
+      </div>
+    </div>
+    <div class="divide-y divide-linha border-y border-linha">
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">De onde vêm as licitações?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Do Portal Nacional de Contratações Públicas (PNCP), o portal oficial onde órgãos federais, estaduais e municipais publicam suas contratações. Não somos órgão público: organizamos e filtramos essas informações para você.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Como o Score de Viabilidade PME é calculado?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Ele combina o encaixe do edital com o seu segmento e a esfera do órgão, com prioridade para contratações municipais. Editais vagos, que não dá para classificar com segurança, recebem nota baixa. É uma estimativa para priorizar a leitura, não uma garantia de vitória.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Preciso de senha para ver a lista?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Não. O botão da mensagem das 7h abre a sua área do assinante por um link pessoal. Depois do primeiro acesso, o celular ou computador fica conectado por 30 dias, sem precisar do link de novo. O link em si vale 7 dias, mas chega um novo a cada mensagem, e você pode pedir outro pelo WhatsApp quando quiser. Não compartilhe o seu link: para dar acesso a alguém da equipe, adicione a pessoa na área do assinante.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Meus funcionários podem acessar?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Sim. O plano inclui o titular e mais 1 pessoa. Cada pessoa entra com o próprio WhatsApp e o próprio link, e você escolhe se ela recebe o alerta das 7h ou só acessa a área. Se alguém sair da empresa, você remove o acesso e o link dessa pessoa para de funcionar na hora.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">E as licitações publicadas há mais tempo?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Na área do assinante, "Ainda abertas" mostra todas as licitações do seu perfil com prazo de proposta em aberto, não importa quando foram publicadas. E o botão "Vou participar" guarda na aba "Vou participar" as que você está preparando, até o prazo acabar.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Posso responder a mensagem?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">O número só envia os alertas e não faz atendimento. Respondendo SAIR, você deixa de receber. Para dúvidas, fale com o suporte.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Em que dias chega o alerta?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">De segunda a sexta, às 7h. Em dia sem licitação nova no seu perfil, chega um aviso curto para você saber que está tudo funcionando.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Como cancelo?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Respondendo SAIR na conversa ou pelo botão "Cancelar alertas" na área do assinante. O cancelamento vale na hora.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Posso mudar meus segmentos depois?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Sim. Durante o piloto, fale com o suporte e ajustamos o seu perfil.</p></details>
+      <details class="group py-5"><summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Vocês atendem outros estados?<span class="text-2xl font-normal text-pinho transition group-open:rotate-45" aria-hidden="true">+</span></summary><p class="mt-3 text-ardosia max-w-leitura">Por enquanto, só a Bahia. Se a sua empresa quer disputar licitações em outro estado, faça o cadastro: você entra na lista de espera e avisamos quando o seu estado for liberado.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-tinta text-white/80">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid gap-10 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1.3fr)] text-sm">
+    <div>
+      <div class="flex items-center gap-2.5 text-white">
+        <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".08"/><rect x="14" y="34" width="9" height="16" rx="2" fill="#889199"/><rect x="27.5" y="25" width="9" height="25" rx="2" fill="#d9922e"/><rect x="41" y="14" width="9" height="36" rx="2" fill="#3fa38d"/></svg>
+        <span class="font-bold text-base">Relevância Licitações</span>
+      </div>
+      <p class="mt-3 max-w-xs">Alertas de licitações públicas para pequenas e médias empresas, de segunda a sexta.</p>
+      <a href="https://instagram.com/relevancialicitacoes" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 text-white hover:text-verdeclaro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@relevancialicitacoes</a>
+    </div>
+    <nav aria-label="Rodapé" class="grid grid-cols-2 gap-x-6 gap-y-2.5">
+      <a href="#como" class="hover:text-white">Como funciona</a>
+      <a href="#perguntas" class="hover:text-white">Perguntas</a>
+      <a href="#assinante" class="hover:text-white">Já sou assinante</a>
+      <a href="/privacidade/" class="hover:text-white">Privacidade</a>
+      <a href="https://pncp.gov.br" target="_blank" rel="noopener" class="hover:text-white">Portal PNCP</a>
+      <a href="https://wa.me/5571996143100" target="_blank" rel="noopener" class="hover:text-white">Suporte</a>
+    </nav>
+    <div>
+      <p>Relevância Digital e Relevância Licitações são marcas de <span class="text-white">59.631.842 DIEGO DE OLIVEIRA LIMA SIMOES</span>, CNPJ <span class="num">59.631.842/0001-94</span>, Lauro de Freitas (BA).</p>
+      <p class="mt-3 text-white/60">Não somos órgão público. As informações vêm do PNCP e não substituem a leitura do edital.</p>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center text-[13px] text-white/50">© <span id="ano">2026</span> Relevância Licitações</div>
+</footer>
+
+<script>
+(function () {
+  // ===== CONFIGURAÇÃO =====
+  // Quando o n8n estiver publicado no servidor, coloque aqui a URL do webhook de cadastro (W6).
+  // Enquanto estiver vazio, o cadastro abre o WhatsApp de suporte com os dados preenchidos.
+  var WEBHOOK_URL = 'https://n8n.relevanciadigital.com.br/webhook/cadastro';
+  var WHATSAPP_SUPORTE = '5571996143100';
+  var MAX_SUB = 5;
+
+  // >>> LISTA-SUBCATEGORIAS (gerado de subcategorias_v3.csv com 72 subcategorias; não editar à mão)
+  var GRUPOS = {
+    'Agropecuária': ['alimentação animal (ração, milho, sal mineral)'],
+    'Alimentação': ['fornecimento de gêneros alimentícios e água', 'fornecimento de refeições prontas', 'merenda escolar', 'nutrição e dietética institucional/hospitalar'],
+    'Comunicação e Marketing': ['gestão de redes sociais institucionais', 'produção de conteúdo audiovisual', 'publicidade e propaganda institucional', 'serviços gráficos e comunicação visual'],
+    'Construção Civil e Engenharia': ['construção de pequeno/médio porte', 'elaboração de projetos de engenharia/arquitetura', 'fiscalização e gerenciamento de obras', 'fornecimento de material de construção, hidrossanitário e tintas', 'instalações elétricas', 'instalações hidráulicas e saneamento', 'pavimentação e obras viárias', 'reforma e manutenção predial'],
+    'Consultoria': ['assessoria de comunicação e imprensa', 'consultoria contábil e fiscal', 'consultoria jurídica', 'consultoria/assessoria em licitações públicas'],
+    'Educação': ['cursos de capacitação profissional', 'fornecimento de material didático', 'treinamentos corporativos in company'],
+    'Equipamentos e Materiais': ['fornecimento de material elétrico', 'fornecimento de material esportivo', 'fornecimento de mobiliário e eletrodomésticos', 'locação de equipamentos de informática', 'locação de mobiliário', 'material de escritório e papelaria', 'uniformes e vestuário profissional'],
+    'Imóveis': ['locação de imóveis'],
+    'Manutenção Especializada': ['manutenção de climatização', 'manutenção de elevadores', 'manutenção de frota de veículos', 'manutenção de geradores e nobreaks'],
+    'Material de Consumo': ['fornecimento de material de limpeza, higiene e descartáveis'],
+    'Saúde': ['fornecimento de equipamentos médico-hospitalares', 'fornecimento de insumos e materiais hospitalares', 'fornecimento de material de laboratório e reagentes', 'fornecimento de medicamentos de uso humano', 'gestão de resíduos de serviços de saúde', 'manutenção de equipamentos médico-hospitalares', 'serviços de diagnóstico por imagem/laboratorial', 'serviços de enfermagem terceirizados', 'serviços laboratoriais, calibração e dosimetria', 'serviços médicos especializados e consultas', 'transporte de pacientes/ambulâncias'],
+    'Segurança': ['monitoramento eletrônico e CFTV', 'segurança contra incêndio (extintores e manutenção)', 'vigilância patrimonial armada', 'vigilância patrimonial desarmada'],
+    'Serviços Gerais': ['copa, cozinha e apoio administrativo', 'dedetização e controle de pragas', 'jardinagem e paisagismo', 'limpeza e conservação predial', 'portaria, recepção e zeladoria'],
+    'TI': ['desenvolvimento de software sob demanda', 'fornecimento de equipamentos e suprimentos de informática', 'hospedagem, nuvem e data center', 'infraestrutura de redes e cabeamento estruturado', 'licenciamento e revenda de software', 'manutenção de equipamentos de informática', 'segurança da informação e cibersegurança', 'serviços de telecom e internet (provedor)', 'suporte técnico e helpdesk'],
+    'Transporte e Logística': ['fornecimento de combustíveis e lubrificantes', 'fretamento de passageiros', 'locação de veículos com motorista', 'transporte e frete de cargas', 'transporte escolar'],
+    'Veterinária': ['fornecimento de medicamentos e insumos veterinários']
+  };
+
+  // Palavras do dia a dia que levam a cada subcategoria (só ajudam a busca; a lista oficial acima não muda).
+  var SINONIMOS = {
+    'alimentação animal (ração, milho, sal mineral)': 'ração, milho, sal mineral, alimentação animal, silagem, pecuária, agropecuária, ração para cães, ração para gatos, forragem, capim, feno',
+    'assessoria de comunicação e imprensa': 'assessoria de imprensa, release, jornalismo, clipping',
+    'construção de pequeno/médio porte': 'obra, construtora, construção, alvenaria, escola, creche, posto de saúde, quadra, mestre de obras, empreiteira, obra civil, construção civil',
+    'consultoria contábil e fiscal': 'contabilidade, contador, auditoria, tributário, folha de pagamento',
+    'consultoria jurídica': 'advogado, advocacia, jurídico, parecer jurídico',
+    'consultoria/assessoria em licitações públicas': 'licitação, assessoria em licitações, pregão, proposta comercial',
+    'copa, cozinha e apoio administrativo': 'copeira, auxiliar administrativo, terceirização de mão de obra, mão de obra, contínuo, cozinheira, cozinheiro, merendeira, auxiliar de cozinha, copa, garçom, recepção de eventos',
+    'cursos de capacitação profissional': 'curso, capacitação, qualificação, oficina, palestra, ead, professor, instrutor, ensino, aula, escola de idiomas, inglês',
+    'dedetização e controle de pragas': 'dedetização, desratização, descupinização, controle de pragas, sanitização, limpeza de caixa d\'água',
+    'desenvolvimento de software sob demanda': 'sistema, software, aplicativo, app, site, desenvolvimento web, programação',
+    'elaboração de projetos de engenharia/arquitetura': 'projeto, arquitetura, arquiteto, engenheiro, topografia, sondagem, laudo, orçamento de obra, topógrafo, geotecnia, georreferenciamento, levantamento topográfico, projeto estrutural',
+    'fiscalização e gerenciamento de obras': 'fiscalização de obra, gerenciamento de obra, supervisão de obra, medição',
+    'fornecimento de combustíveis e lubrificantes': 'combustível, gasolina, diesel, etanol, óleo lubrificante, posto de combustível, arla, gás de cozinha, botijão, botijão de gás, gás glp, glp',
+    'fornecimento de equipamentos e suprimentos de informática': 'computador, notebook, impressora, monitor, teclado, mouse, memória, ssd, toner, cartucho, cabo de rede, no-break, periféricos, tablet, celular, smartphone, projetor, data show, webcam, headset, pen drive, hd externo',
+    'fornecimento de equipamentos médico-hospitalares': 'equipamento médico, cama hospitalar, desfibrilador, monitor multiparâmetro, autoclave',
+    'fornecimento de gêneros alimentícios e água': 'gêneros alimentícios, alimentos, carnes, café, açúcar, água mineral, galão de água, cesta básica, hortifruti, mercado, atacado, cestas básicas, arroz, feijão, leite, ovos, frango, peixe, carne bovina, açougue, frigorífico, pão, padaria, biscoito, macarrão, óleo de soja, laticínios, queijo, frutas, legumes, verduras, polpa de fruta, supermercado, mercadinho, mercearia, distribuidora de alimentos, bebida, bebidas, refrigerante, suco, gelo, sorvete, picolé, doces',
+    'fornecimento de insumos e materiais hospitalares': 'luva, seringa, gaze, curativo, máscara, agulha, cateter, material hospitalar, opme, órtese, prótese, material ortopédico, cadeira de rodas, oxigênio, gases medicinais, fralda geriátrica, fralda, material odontológico',
+    'fornecimento de material de construção, hidrossanitário e tintas': 'material de construção, cimento, areia, tijolo, tubo, conexões, tinta, hidrossanitário, madeira, ferragens, loja de construção, brita, bloco, telha, ferro, aço, vergalhão, cerâmica, porcelanato, piso cerâmico, vidro, porta, janela, fechadura, ferragem',
+    'fornecimento de material de laboratório e reagentes': 'reagente, vidraria, meio de cultura, tubo de ensaio, material de laboratório',
+    'fornecimento de material de limpeza, higiene e descartáveis': 'material de limpeza, detergente, desinfetante, sabão, papel higiênico, papel toalha, copo descartável, saco de lixo, álcool em gel, produtos de limpeza, sabonete, vassoura, rodo, absorvente, fralda descartável, shampoo, creme dental, escova de dente, pano de chão, balde',
+    'fornecimento de material didático': 'livro, apostila, livro didático, kit escolar, material pedagógico, brinquedo pedagógico, brinquedo, brinquedos, kits escolares, jogos pedagógicos, mochila escolar, caderno escolar, jogo educativo',
+    'fornecimento de material elétrico': 'material elétrico, cabo elétrico, fio, tomada, disjuntor, lâmpada, pilha, interruptor, reator',
+    'fornecimento de material esportivo': 'material esportivo, bola, rede de vôlei, trave, colchonete, academia, equipamento esportivo, ginástica, bicicleta, tatame, rede de futebol, troféu, medalha, instrumento musical, fanfarra, banda marcial',
+    'fornecimento de medicamentos de uso humano': 'medicamento, remédio, farmácia, distribuidora de medicamentos, soro',
+    'fornecimento de medicamentos e insumos veterinários': 'veterinário, veterinária, vacina animal, clínica veterinária, pet, cachorro, cão, gato, castração, cavalo, gado, vacinação animal, canil, zoonose',
+    'fornecimento de mobiliário e eletrodomésticos': 'móveis, cadeira, mesa, armário, estante, cama, colchão, geladeira, fogão, bebedouro, eletrodoméstico, ar-condicionado novo, ar-condicionado, ar condicionado, split, ventilador, freezer, micro-ondas, tv, televisão, smart tv, cortina, persiana, colchões',
+    'fornecimento de refeições prontas': 'marmita, marmitex, quentinha, refeição, restaurante, almoço, buffet, coffee break, lanche, alimentação, comida, comida pronta, comida caseira, prato feito, self service, refeitório, cozinha industrial, lanchonete, cantina, kit lanche, café da manhã, jantar, salgado, salgadinho, bolo, torta, doces, confeitaria, sanduíche, churrasco, pizza, catering, fornecimento de alimentação',
+    'fretamento de passageiros': 'fretamento, ônibus, van, micro-ônibus, excursão',
+    'gestão de redes sociais institucionais': 'instagram, facebook, social media, redes sociais, marketing digital, tráfego pago',
+    'gestão de resíduos de serviços de saúde': 'lixo hospitalar, resíduo hospitalar, coleta de resíduos, rss, incineração, resíduo de saúde',
+    'hospedagem, nuvem e data center': 'hospedagem, servidor, nuvem, cloud, data center, backup',
+    'infraestrutura de redes e cabeamento estruturado': 'rede, cabeamento, fibra óptica, wi-fi, switch, rack, wifi, roteador, access point, rede wifi',
+    'instalações elétricas': 'eletricista, elétrica, iluminação, iluminação pública, subestação, quadro elétrico, energia solar, fotovoltaica, spda, para-raios, placa solar, painel solar',
+    'instalações hidráulicas e saneamento': 'encanador, hidráulica, esgoto, saneamento, água, poço artesiano, cisterna, caixa d\'água',
+    'jardinagem e paisagismo': 'jardinagem, jardim, roçagem, poda, paisagismo, capina, áreas verdes, grama, árvore, muda, mudas, viveiro, roçadeira, motosserra, plantio, adubo, fertilizante, semente, irrigação',
+    'licenciamento e revenda de software': 'licença, microsoft, office, antivírus, windows, revenda de software',
+    'limpeza e conservação predial': 'limpeza, faxina, conservação, servente, serviços gerais, higienização, diarista, faxineira, auxiliar de limpeza, limpeza de vidros, limpeza pós-obra',
+    'locação de equipamentos de informática': 'aluguel de computador, locação de notebook, outsourcing de impressão, aluguel de impressora',
+    'locação de imóveis': 'aluguel de imóvel, imóvel, prédio, galpão, sala comercial',
+    'locação de mobiliário': 'aluguel de móveis, tenda, estrutura para eventos, palco, aluguel de cadeiras, aluguel de mesas, evento, eventos, festa, show, decoração, som, sonorização, iluminação de palco, banheiro químico, toldo, grade de proteção, camarim',
+    'locação de veículos com motorista': 'aluguel de carro, locação de veículo, carro com motorista, motorista, uber, táxi, transporte por aplicativo, motoboy, moto com motorista, locação de carro, aluguel de van',
+    'manutenção de climatização': 'ar-condicionado, ar condicionado, climatização, refrigeração, split, pmoc',
+    'manutenção de elevadores': 'elevador, escada rolante, plataforma elevatória',
+    'manutenção de equipamentos de informática': 'conserto de computador, manutenção de computador, assistência técnica, conserto de impressora',
+    'manutenção de equipamentos médico-hospitalares': 'engenharia clínica, manutenção hospitalar',
+    'manutenção de frota de veículos': 'mecânica, oficina mecânica, pneu, troca de óleo, peças automotivas, frota, funilaria, borracharia, lava jato, lavagem de veículos, guincho, reboque, autopeças, auto peças, retífica, alinhamento, balanceamento',
+    'manutenção de geradores e nobreaks': 'gerador, nobreak, ups, grupo gerador, bateria, energia de emergência',
+    'material de escritório e papelaria': 'papel a4, caneta, papelaria, material de expediente, envelope, caderno, agenda, calendário, carimbo, grampeador, clips, lápis, borracha, pasta, arquivo',
+    'merenda escolar': 'merenda, alimentação escolar, hortifruti, frutas, verduras, pnae, creche, escola, comida escolar, lanche escolar, kit merenda, agricultura familiar',
+    'monitoramento eletrônico e CFTV': 'câmera, câmera de segurança, instalação de câmeras, cftv, alarme, monitoramento, controle de acesso, catraca, interfone, cerca elétrica, portão eletrônico',
+    'nutrição e dietética institucional/hospitalar': 'nutricionista, dieta hospitalar, cozinha hospitalar, lactário',
+    'pavimentação e obras viárias': 'asfalto, pavimentação, calçamento, paralelepípedo, meio-fio, sinalização viária, tapa-buraco, terraplenagem',
+    'portaria, recepção e zeladoria': 'porteiro, portaria, recepcionista, recepção, zelador',
+    'produção de conteúdo audiovisual': 'vídeo, filmagem, fotografia, edição de vídeo, drone, podcast, transmissão ao vivo, live, fotógrafo, fotos, ensaio fotográfico, cobertura de evento',
+    'publicidade e propaganda institucional': 'agência de publicidade, campanha, outdoor, rádio, televisão, mídia',
+    'reforma e manutenção predial': 'reforma, pintura, pedreiro, manutenção predial, telhado, impermeabilização, gesso, drywall, piso, serralheria, marcenaria, pintor, gesseiro, vidraceiro, vidraçaria, vidro, solda, serralheiro, janela, porta, fechadura, chaveiro, piscina, forro, cerâmica, revestimento, marmoraria, mármore, granito',
+    'segurança contra incêndio (extintores e manutenção)': 'extintor, recarga de extintor, hidrante, mangueira de incêndio, sinalização de emergência, avcb, combate a incêndio, brigadista, bombeiro civil, salva-vidas, guarda-vidas, alarme de incêndio, detector de fumaça',
+    'segurança da informação e cibersegurança': 'cibersegurança, firewall, lgpd, pentest, segurança da informação',
+    'serviços de diagnóstico por imagem/laboratorial': 'exame, raio-x, ultrassom, tomografia, ressonância, análises clínicas, exame laboratorial',
+    'serviços de enfermagem terceirizados': 'enfermeiro, enfermagem, técnico de enfermagem, home care, cuidador, socorrista, cuidadora, cuidador de idosos',
+    'serviços de telecom e internet (provedor)': 'internet, link de internet, provedor, telefonia, telefone, fibra para internet, link dedicado, chip, internet móvel, wifi, banda larga',
+    'serviços gráficos e comunicação visual': 'gráfica, impressão, panfleto, banner, placa, adesivo, fachada, letreiro, sinalização, cartão de visita, plotagem, bandeira, faixa, carimbo, crachá, convite, folder, cartaz, brindes personalizados, caneca personalizada',
+    'serviços laboratoriais, calibração e dosimetria': 'calibração, análise de água, análises ambientais, dosimetria, laudo laboratorial, metrologia',
+    'serviços médicos especializados e consultas': 'médico, plantão médico, consulta, especialista, clínica, telemedicina, dentista, odontologia, odontológico, fisioterapia, fisioterapeuta, psicólogo, psicóloga, psicologia, fonoaudiologia, oftalmologista, ótica, óculos',
+    'suporte técnico e helpdesk': 'suporte técnico, helpdesk, service desk, atendimento de ti',
+    'transporte de pacientes/ambulâncias': 'ambulância, uti móvel, remoção de pacientes, transporte sanitário',
+    'transporte e frete de cargas': 'frete, carga, mudança, caminhão, logística, entrega, caçamba, entulho, retirada de entulho, carro pipa, caminhão pipa, água por caminhão, correio, motoboy de entregas, entrega de documentos',
+    'transporte escolar': 'ônibus escolar, van escolar',
+    'treinamentos corporativos in company': 'treinamento, workshop, liderança, nr, brigada de incêndio, primeiros socorros',
+    'uniformes e vestuário profissional': 'uniforme, farda, fardamento, camiseta, jaleco, epi, bota, calçado, camisa, roupa, tecido, costura, confecção, sapato, chapéu, boné, colete, uniforme escolar',
+    'vigilância patrimonial armada': 'vigilante, segurança armada, escolta armada',
+    'vigilância patrimonial desarmada': 'vigia, segurança, ronda, controlador de acesso, vigilante, vigilante desarmado, segurança patrimonial'
+  };
+  // <<< LISTA-SUBCATEGORIAS
+
+  var lista = document.getElementById('lista-sub');
+  var contador = document.getElementById('contador');
+  var busca = document.getElementById('busca-sub');
+  var form = document.getElementById('form-cadastro');
+  // Estado fora do piloto (CEO, 20/12/2026): aviso abaixo do campo; o envio continua liberado.
+  var UFS_PILOTO = ['BA'];
+  form.elements.uf.addEventListener('change', function () {
+    var v = form.elements.uf.value;
+    document.getElementById('aviso-uf').classList.toggle('hidden', !v || UFS_PILOTO.indexOf(v) >= 0);
+  });
+  var erro = document.getElementById('erro');
+  var btn = document.getElementById('btn-enviar');
+
+  function semAcento(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  var TODAS = [];
+
+  Object.keys(GRUPOS).forEach(function (grupo) {
+    var bloco = document.createElement('div');
+    bloco.className = 'grupo';
+    var titulo = document.createElement('p');
+    titulo.className = 'text-[13px] font-semibold text-ardosia mb-2';
+    titulo.textContent = grupo;
+    bloco.appendChild(titulo);
+    var wrap = document.createElement('div');
+    wrap.className = 'flex flex-wrap gap-2';
+    GRUPOS[grupo].forEach(function (sub) {
+      var label = document.createElement('label');
+      label.className = 'sub inline-block cursor-pointer';
+      label.dataset.busca = semAcento(grupo + ' ' + sub + ', ' + (SINONIMOS[sub] || ''));
+      TODAS.push({ sub: sub, grupo: grupo, nome: semAcento(sub), termos: (SINONIMOS[sub] || '').split(',').map(function (t) { return t.trim(); }).filter(Boolean) });
+      var input = document.createElement('input');
+      input.type = 'checkbox'; input.name = 'subcategorias'; input.value = sub;
+      var span = document.createElement('span');
+      span.className = 'inline-block rounded-full border border-linha bg-white px-3 py-1.5 text-sm text-tinta hover:border-pinho';
+      span.textContent = sub;
+      label.appendChild(input); label.appendChild(span);
+      wrap.appendChild(label);
+    });
+    bloco.appendChild(wrap);
+    lista.appendChild(bloco);
+  });
+
+  function marcadas() { return Array.prototype.slice.call(form.querySelectorAll('input[name="subcategorias"]:checked')); }
+
+  lista.addEventListener('change', function () {
+    var n = marcadas().length;
+    document.getElementById('ajuda-limite').classList.toggle('hidden', n < MAX_SUB);
+    contador.textContent = n === 0 ? '(até ' + MAX_SUB + ', nenhum escolhido)' : '(até ' + MAX_SUB + ', ' + n + (n === 1 ? ' escolhido)' : ' escolhidos)');
+    form.querySelectorAll('input[name="subcategorias"]').forEach(function (i) { i.disabled = !i.checked && n >= MAX_SUB; });
+  });
+
+  function filtrarLista(q) {
+    lista.querySelectorAll('.grupo').forEach(function (g) {
+      var algum = false;
+      g.querySelectorAll('label.sub').forEach(function (l) {
+        var ok = !q || l.dataset.busca.indexOf(q) !== -1;
+        l.style.display = ok ? '' : 'none';
+        if (ok) algum = true;
+      });
+      g.style.display = algum ? '' : 'none';
+    });
+  }
+
+  // ===== Autocompletar: o cliente digita o que vende e escolhe o segmento =====
+  var caixa = document.getElementById('sugestoes');
+  var aviso = document.getElementById('aviso-sub');
+  var outros = form.querySelector('textarea[name="outros_produtos"]');
+  var itens = [], ativo = -1;
+
+  function caixaFechar() { caixa.classList.add('hidden'); busca.setAttribute('aria-expanded', 'false'); busca.removeAttribute('aria-activedescendant'); ativo = -1; }
+
+  // Busca por palavras: ignora palavras genéricas (instalar, venda, serviço...), aceita plural,
+  // começo de palavra ("cam" acha "câmera") e um erro de digitação em palavras maiores.
+  var VAZIAS = ('a o as os um uma uns umas de da do das dos e em no na nos nas para pra pro por com sem ao aos que ' +
+    'servico servicos venda vendas vendo vender vendemos fornecimento fornecer fornecemos forneco ' +
+    'instalar instalacao instalacoes instalo instalamos fazer faco fazemos prestacao prestamos presto ' +
+    'empresa trabalho trabalhamos trabalhar mexo mexemos atuo atuamos ramo area tipo tipos geral gerais').split(' ');
+  function raiz(w) { if (w.length > 4 && /[oa]es$/.test(w)) return w.slice(0, -3) + 'ao'; if (w.length > 4 && /res$/.test(w)) return w.slice(0, -2); if (w.length > 3 && /s$/.test(w)) return w.slice(0, -1); return w; }
+  function palavras(t) { return semAcento(t).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1; }).map(raiz); }
+  var VZ = VAZIAS.map(raiz);
+  function chaves(t) { return palavras(t).filter(function (w) { return VZ.indexOf(w) === -1; }); }
+  function distUm(a, b) { // true se a e b diferem em até 1 letra (troca, falta ou sobra)
+    if (Math.abs(a.length - b.length) > 1) return false;
+    var i = 0, j = 0, dif = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      if (++dif > 1) return false;
+      if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+    }
+    return dif + (a.length - i) + (b.length - j) <= 1;
+  }
+  function casa(token, w) {
+    if (w === token) return 3;
+    if (token.length >= 3 && w.indexOf(token) === 0) return 2;
+    if (token.length >= 5 && w.length >= 5 && distUm(token, w)) return 1;
+    return 0;
+  }
+  TODAS.forEach(function (s) {
+    s.pNome = chaves(s.sub + ' ' + s.grupo);
+    s.pTermos = s.termos.map(function (t) { return { t: t, p: chaves(t) }; });
+  });
+
+  function sugerir(qBruto) {
+    var tokens = chaves(qBruto);
+    if (!tokens.length) tokens = palavras(qBruto);
+    if (!tokens.length) return [];
+    var linhas = TODAS.map(function (s) {
+      var porToken = tokens.map(function (tk) {
+        var melhor = 0, termo = '', noNome = false;
+        s.pNome.forEach(function (w) { var c = casa(tk, w); if (c > melhor || (c === melhor && c && !noNome)) { melhor = c; termo = ''; noNome = true; } });
+        s.pTermos.forEach(function (o) { o.p.forEach(function (w) { var c = casa(tk, w); if (c > melhor) { melhor = c; termo = o.t; noNome = false; } }); });
+        return { forca: melhor, termo: termo, noNome: noNome };
+      });
+      return { s: s, porToken: porToken };
+    });
+    // erro de digitação só conta quando a palavra não existe (exata ou como começo) em nenhum segmento:
+    // assim "fruta" não puxa "frota" e "festa" não puxa "cesta"
+    tokens.forEach(function (_, i) {
+      var temForte = linhas.some(function (l) { return l.porToken[i].forca >= 2; });
+      if (temForte) linhas.forEach(function (l) { if (l.porToken[i].forca === 1) l.porToken[i] = { forca: 0, termo: '', noNome: false }; });
+    });
+    // palavra rara pesa mais: "reforma" (1 segmento) vale mais que "escola" (4 segmentos)
+    var df = tokens.map(function (_, i) { return linhas.filter(function (l) { return l.porToken[i].forca; }).length || 1; });
+    var achados = [];
+    linhas.forEach(function (l) {
+      var acertos = 0, pontos = 0, motivo = '';
+      l.porToken.forEach(function (m, i) {
+        if (!m.forca) return;
+        acertos++; pontos += (m.forca + (m.noNome ? 1 : 0)) / df[i];
+        if (m.termo && !motivo) motivo = m.termo;
+      });
+      if (acertos) achados.push({ s: l.s, acertos: acertos, pontos: pontos, motivo: motivo });
+    });
+    if (!achados.length) return [];
+    var max = Math.max.apply(null, achados.map(function (a) { return a.acertos; }));
+    achados = achados.filter(function (a) { return a.acertos === max; });
+    achados.sort(function (a, b) { return b.pontos - a.pontos || a.s.sub.localeCompare(b.s.sub); });
+    return achados.slice(0, 7);
+  }
+
+  function montar() {
+    var bruto = busca.value.trim();
+    caixa.innerHTML = ''; itens = []; ativo = -1;
+    if (bruto.length < 2) { caixaFechar(); return; }
+    var achados = sugerir(bruto);
+    achados.forEach(function (a, i) {
+      var cb = form.querySelector('input[name="subcategorias"][value="' + a.s.sub.replace(/"/g, '\\"') + '"]');
+      var li = document.createElement('li');
+      li.id = 'sug-' + i; li.setAttribute('role', 'option'); li.setAttribute('aria-selected', 'false');
+      li.className = 'cursor-pointer px-4 py-2.5 hover:bg-papel';
+      var t = document.createElement('p'); t.className = 'text-sm font-semibold text-tinta';
+      t.textContent = a.s.sub + (cb && cb.checked ? ' (já escolhido)' : '');
+      var d = document.createElement('p'); d.className = 'text-[13px] text-ardosia';
+      d.textContent = a.s.grupo + (a.motivo ? ' · por "' + a.motivo + '"' : '');
+      li.appendChild(t); li.appendChild(d);
+      li.addEventListener('mousedown', function (e) { e.preventDefault(); escolher(a.s.sub); });
+      caixa.appendChild(li); itens.push({ li: li, sub: a.s.sub });
+    });
+    // Sem segmento parecido: oferece guardar o texto no campo "O que mais a sua empresa faz ou vende?"
+    var li = document.createElement('li');
+    li.id = 'sug-outros'; li.setAttribute('role', 'option'); li.setAttribute('aria-selected', 'false');
+    li.className = 'cursor-pointer px-4 py-2.5 border-t border-linha text-[13px] text-pinho font-semibold hover:bg-papel';
+    li.textContent = (achados.length ? 'Não é nenhum desses? ' : 'Nenhum segmento encontrado. ') + 'Anotar "' + bruto + '" em "O que mais a sua empresa faz ou vende?"';
+    li.addEventListener('mousedown', function (e) { e.preventDefault(); anotar(bruto); });
+    caixa.appendChild(li); itens.push({ li: li, outros: bruto });
+    caixa.classList.remove('hidden'); busca.setAttribute('aria-expanded', 'true');
+  }
+
+  function marcarAtivo(i) {
+    itens.forEach(function (it, k) { it.li.setAttribute('aria-selected', k === i ? 'true' : 'false'); it.li.classList.toggle('bg-papel', k === i); });
+    ativo = i;
+    if (i >= 0) { busca.setAttribute('aria-activedescendant', itens[i].li.id); itens[i].li.scrollIntoView({ block: 'nearest' }); }
+  }
+
+  function filtrarPorBusca() {
+    var bruto = busca.value.trim();
+    if (bruto.length < 2) { filtrarLista(''); return; }
+    var nomes = sugerir(bruto).map(function (a) { return a.s.sub; });
+    if (!nomes.length) { filtrarLista(''); return; }
+    lista.querySelectorAll('.grupo').forEach(function (g) {
+      var algum = false;
+      g.querySelectorAll('label.sub').forEach(function (l) { var ok = nomes.indexOf(l.querySelector('input').value) !== -1; l.style.display = ok ? '' : 'none'; if (ok) algum = true; });
+      g.style.display = algum ? '' : 'none';
+    });
+  }
+
+  function limparBusca() { busca.value = ''; filtrarLista(''); caixaFechar(); }
+
+  function escolher(sub) {
+    var cb = form.querySelector('input[name="subcategorias"][value="' + sub.replace(/"/g, '\\"') + '"]');
+    if (!cb) return;
+    if (cb.checked) { aviso.textContent = sub + ' já está escolhido.'; limparBusca(); return; }
+    if (marcadas().length >= MAX_SUB) { aviso.textContent = 'Limite de ' + MAX_SUB + ' segmentos. Desmarque um para trocar.'; document.getElementById('ajuda-limite').classList.remove('hidden'); caixaFechar(); return; }
+    cb.checked = true; cb.dispatchEvent(new Event('change', { bubbles: true }));
+    aviso.textContent = 'Segmento adicionado: ' + sub + '.';
+    limparBusca();
+    cb.closest('label').scrollIntoView({ block: 'nearest' });
+  }
+
+  function anotar(texto) {
+    var atual = outros.value.trim();
+    var novo = atual ? atual + ', ' + texto : texto;
+    outros.value = novo.slice(0, 300);
+    aviso.textContent = '"' + texto + '" anotado em O que mais a sua empresa faz ou vende.';
+    limparBusca();
+  }
+
+  busca.addEventListener('input', function () { filtrarPorBusca(); montar(); });
+  busca.addEventListener('keydown', function (e) {
+    if (caixa.classList.contains('hidden')) { if (e.key === 'ArrowDown' && busca.value.trim().length >= 2) { montar(); e.preventDefault(); } return; }
+    if (e.key === 'ArrowDown') { marcarAtivo(Math.min(ativo + 1, itens.length - 1)); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { marcarAtivo(Math.max(ativo - 1, 0)); e.preventDefault(); }
+    else if (e.key === 'Enter') { e.preventDefault(); var it = itens[ativo >= 0 ? ativo : 0]; if (it) { if (it.sub) escolher(it.sub); else anotar(it.outros); } }
+    else if (e.key === 'Escape') { caixaFechar(); }
+  });
+  busca.addEventListener('blur', function () { setTimeout(caixaFechar, 120); });
+  busca.addEventListener('focus', function () { if (busca.value.trim().length >= 2) montar(); });
+
+  var tel = form.elements.whatsapp;
+  tel.addEventListener('input', function () {
+    var d = tel.value.replace(/\D/g, '').slice(0, 11);
+    var f = d;
+    if (d.length > 2) f = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+    if (d.length > 7) f = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
+    tel.value = f;
+  });
+
+  // CNPJ numérico ou alfanumérico (IN RFB 2.229/2024): 12 posições A–Z/0–9 e 2 dígitos verificadores (módulo 11, ASCII − 48).
+  function cnpjValido(v) {
+    var c = String(v || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
+    if (!/^[0-9A-Z]{12}[0-9]{2}$/.test(c) || /^(.)\1{13}$/.test(c)) return '';
+    function dv(n) { var p = n === 12 ? [5,4,3,2,9,8,7,6,5,4,3,2] : [6,5,4,3,2,9,8,7,6,5,4,3,2], s = 0;
+      for (var i = 0; i < n; i++) s += (c.charCodeAt(i) - 48) * p[i]; var r = s % 11; return r < 2 ? 0 : 11 - r; }
+    return (dv(12) === +c[12] && dv(13) === +c[13]) ? c : '';
+  }
+  function formatarCnpj(c) { return c.length === 14 ? c.slice(0,2) + '.' + c.slice(2,5) + '.' + c.slice(5,8) + '/' + c.slice(8,12) + '-' + c.slice(12) : c; }
+  form.elements.cnpj.addEventListener('input', function () {
+    var c = this.value.toUpperCase().replace(/[^0-9A-Z]/g, '').slice(0, 14), o = '';
+    for (var i = 0; i < c.length; i++) { if (i === 2 || i === 5) o += '.'; if (i === 8) o += '/'; if (i === 12) o += '-'; o += c[i]; }
+    this.value = o;
+  });
+
+  function mostrarErro(msg) { erro.textContent = msg; erro.classList.remove('hidden'); erro.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    erro.classList.add('hidden');
+    if (form.elements.site_url.value) return;
+    var nome = form.elements.nome.value.trim();
+    var empresa = form.elements.empresa.value.trim();
+    var digitos = tel.value.replace(/\D/g, '');
+    var uf = form.elements.uf.value;
+    var subs = marcadas().map(function (i) { return i.value; });
+    if (nome.length < 3) return mostrarErro('Informe o seu nome.');
+    if (empresa.length < 2) return mostrarErro('Informe o nome da empresa.');
+    var cnpj = cnpjValido(form.elements.cnpj.value);
+    if (!cnpj) return mostrarErro('Confira o CNPJ.');
+    if (!/^\d{2}9\d{8}$/.test(digitos)) return mostrarErro('Informe um WhatsApp válido com DDD, por exemplo (71) 99999-9999.');
+    var email = form.elements.email.value.trim();
+    if (email && !/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(email)) return mostrarErro('Confira o e-mail.');
+    if (!uf) return mostrarErro('Selecione o estado onde você quer disputar licitações.');
+    if (subs.length === 0) return mostrarErro('Escolha pelo menos 1 segmento.');
+    if (!form.elements.optin.checked) return mostrarErro('Para receber os alertas, marque a autorização de envio pelo WhatsApp.');
+
+    var dados = {
+      nome: nome, empresa: empresa, cnpj: cnpj, whatsapp_e164: '+55' + digitos, email: email, uf: uf,
+      regiao: form.elements.regiao.value.trim(), subcategorias: subs,
+      outros_produtos: form.elements.outros_produtos.value.trim(), optin: true,
+      optin_texto: 'Aceito receber alertas diários de licitações da Relevância Licitações pelo WhatsApp, no número informado, e por e-mail quando o WhatsApp falhar. Posso cancelar quando quiser.',
+      optin_origem: 'landing_v2', enviado_em: new Date().toISOString()
+    };
+
+    function concluir() { form.classList.add('hidden'); document.getElementById('sucesso').classList.remove('hidden'); }
+
+    function viaWhatsApp() {
+      var texto = 'Quero participar do piloto do Relevância Licitações.\n' +
+        'Nome: ' + dados.nome + '\nEmpresa: ' + dados.empresa + '\nCNPJ: ' + formatarCnpj(dados.cnpj) + '\nWhatsApp: ' + dados.whatsapp_e164 +
+        '\nEstado: ' + dados.uf + (dados.regiao ? '\nRegião: ' + dados.regiao : '') +
+        '\nSegmentos: ' + dados.subcategorias.join('; ') +
+        (dados.outros_produtos ? '\nTambém vende: ' + dados.outros_produtos : '') +
+        '\nAutorizo o envio de alertas diários pelo WhatsApp.';
+      window.open('https://wa.me/' + WHATSAPP_SUPORTE + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+      concluir();
+    }
+
+    if (!WEBHOOK_URL) return viaWhatsApp();
+
+    btn.disabled = true; btn.textContent = 'Enviando';
+    // text/plain: o navegador não faz a pré-checagem de CORS; o n8n lê o JSON do corpo.
+    fetch(WEBHOOK_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(dados) })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) {
+        if (j && j.ok) {
+          if (j.status === 'lista_espera') document.querySelector('#sucesso p').textContent = 'As vagas do piloto estão preenchidas, e avisamos quando abrirmos novas.';
+          if (j.status === 'fora_estado') document.querySelector('#sucesso p').textContent = 'Por enquanto o piloto atende só a Bahia. Guardamos seu cadastro e avisamos quando o seu estado for liberado.';
+          return concluir();
+        }
+        btn.disabled = false; btn.textContent = 'Quero participar do piloto';
+        if (j && j.status === 'limite_ip') {
+          // Texto do documento da landing, "Mensagens de retorno" > "Limite de cadastros atingido" (CEO, 23/12/2026)
+          mostrarErro('Recebemos vários cadastros desta conexão. Tente de novo em uma hora ou fale com a gente no ');
+          var lk = document.createElement('a');
+          lk.href = 'https://wa.me/' + WHATSAPP_SUPORTE; lk.target = '_blank'; lk.rel = 'noopener';
+          lk.className = 'font-semibold underline underline-offset-2'; lk.textContent = 'WhatsApp de suporte';
+          erro.appendChild(lk); erro.appendChild(document.createTextNode('.'));
+          return;
+        }
+        mostrarErro((j && j.mensagem) || 'O cadastro não foi enviado. Tente de novo em instantes ou fale com o suporte pelo WhatsApp.');
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = 'Quero participar do piloto';
+        mostrarErro('O cadastro não foi enviado. Tente de novo em instantes ou fale com o suporte pelo WhatsApp.');
+      });
+  });
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  // Abas da prévia (teclado: setas esquerda/direita, Home, End)
+  var abas = Array.prototype.slice.call(document.querySelectorAll('#previa [role="tab"]'));
+  function ativar(aba, foco) {
+    abas.forEach(function (a) {
+      var sel = a === aba;
+      a.setAttribute('aria-selected', sel ? 'true' : 'false');
+      a.tabIndex = sel ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !sel;
+    });
+    if (foco) aba.focus();
+  }
+  abas.forEach(function (a, i) {
+    a.addEventListener('click', function () { ativar(a, false); });
+    a.addEventListener('keydown', function (e) {
+      var n = null;
+      if (e.key === 'ArrowRight') n = abas[(i + 1) % abas.length];
+      if (e.key === 'ArrowLeft') n = abas[(i - 1 + abas.length) % abas.length];
+      if (e.key === 'Home') n = abas[0];
+      if (e.key === 'End') n = abas[abas.length - 1];
+      if (n) { e.preventDefault(); ativar(n, true); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
